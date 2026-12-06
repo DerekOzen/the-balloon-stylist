@@ -1919,5 +1919,21 @@
     "createdBy": "mia",
     "updatedAt": "2026-12-06T11:05:48.466Z",
     "updatedBy": "mia"
+  },
+  {
+    "id": "pg-121",
+    "path": "/party-balloons-frenchs-forest",
+    "type": "page",
+    "title": "Party Balloons Frenchs Forest | Forest Homes and Offices",
+    "seoTitle": "Party Balloons Frenchs Forest | Forest Homes and Offices",
+    "seoDescription": "Party balloons in Frenchs Forest for family homes and business parks. Helium bouquets for birthdays and new babies, with guidance on hospital balloon rules.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-06T11:05:52.947Z",
+    "createdBy": "mia",
+    "updatedAt": "2026-12-06T11:05:52.947Z",
+    "updatedBy": "mia"
   }
 ]
