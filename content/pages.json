@@ -4367,5 +4367,21 @@
     "createdBy": "mia",
     "updatedAt": "2026-12-06T11:15:42.208Z",
     "updatedBy": "mia"
+  },
+  {
+    "id": "pg-274",
+    "path": "/test-party-balloons-penrith",
+    "type": "page",
+    "title": "Party Balloons Penrith | Helium Balloons and Delivery",
+    "seoTitle": "Party Balloons Penrith | Helium Balloons and Delivery",
+    "seoDescription": "Party balloons in Penrith with delivery across the district. Helium balloons, garlands, arches and styling for birthdays, showers and local venue events.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-06T11:42:54.291Z",
+    "createdBy": "mia",
+    "updatedAt": "2026-12-06T11:42:54.291Z",
+    "updatedBy": "mia"
   }
 ]
