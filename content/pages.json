@@ -4458,10 +4458,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-06T12:46:02.863Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-06T12:46:02.863Z",
+    "updatedAt": "2026-12-06T12:46:36.767Z",
     "updatedBy": "mia"
   }
 ]
