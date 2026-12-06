@@ -2735,5 +2735,21 @@
     "createdBy": "mia",
     "updatedAt": "2026-12-06T11:06:22.738Z",
     "updatedBy": "mia"
+  },
+  {
+    "id": "pg-172",
+    "path": "/party-balloons-miranda",
+    "type": "page",
+    "title": "Party Balloons Miranda | Homes, Apartments and Venues",
+    "seoTitle": "Party Balloons Miranda | Homes, Apartments and Venues",
+    "seoDescription": "Party balloons in Miranda, the retail heart of the Shire. Gift bouquets for apartments and homes, plus arches and table pieces for function venues.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-06T11:06:26.701Z",
+    "createdBy": "mia",
+    "updatedAt": "2026-12-06T11:06:26.701Z",
+    "updatedBy": "mia"
   }
 ]
