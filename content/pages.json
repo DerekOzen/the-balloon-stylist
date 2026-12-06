@@ -121,10 +121,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-06T10:24:35.899Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-06T10:24:35.899Z",
+    "updatedAt": "2026-12-06T10:27:17.069Z",
     "updatedBy": "mia"
   },
   {
