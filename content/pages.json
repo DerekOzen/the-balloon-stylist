@@ -4383,5 +4383,37 @@
     "createdBy": "mia",
     "updatedAt": "2026-12-06T11:45:17.116Z",
     "updatedBy": "mia"
+  },
+  {
+    "id": "pg-275",
+    "path": "/test3-home",
+    "type": "page",
+    "title": "The Balloon Stylist | Sydney Balloon Stylist for Events",
+    "seoTitle": "The Balloon Stylist | Sydney Balloon Stylist for Events",
+    "seoDescription": "The Balloon Stylist is Evra Ozen's Sydney balloon styling business. Custom balloon decor for birthdays, showers, weddings and corporate events. Enquire now.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-06T12:10:12.942Z",
+    "createdBy": "mia",
+    "updatedAt": "2026-12-06T12:10:12.942Z",
+    "updatedBy": "mia"
+  },
+  {
+    "id": "pg-276",
+    "path": "/test3-party-balloons-penrith",
+    "type": "page",
+    "title": "Party Balloons Penrith | Helium Balloons and Delivery",
+    "seoTitle": "Party Balloons Penrith | Helium Balloons and Delivery",
+    "seoDescription": "Party balloons in Penrith with delivery across the district. Helium balloons, garlands, arches and styling for birthdays, showers and local venue events.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-06T12:10:12.942Z",
+    "createdBy": "mia",
+    "updatedAt": "2026-12-06T12:10:12.942Z",
+    "updatedBy": "mia"
   }
 ]
