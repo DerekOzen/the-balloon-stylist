@@ -1103,5 +1103,21 @@
     "createdBy": "mia",
     "updatedAt": "2026-12-06T11:03:49.811Z",
     "updatedBy": "mia"
+  },
+  {
+    "id": "pg-70",
+    "path": "/party-balloons-bonnyrigg",
+    "type": "page",
+    "title": "Party Balloons Bonnyrigg | Many Traditions, One Service",
+    "seoTitle": "Party Balloons Bonnyrigg | Many Traditions, One Service",
+    "seoDescription": "Party balloons in Bonnyrigg for family homes, community halls and club functions. Helium bouquets and backdrops in colours that suit each tradition.",
+    "layout": "mockup",
+    "headerPartId": "header-3",
+    "footerPartId": "footer-3",
+    "status": "draft",
+    "createdAt": "2026-12-06T11:03:54.248Z",
+    "createdBy": "mia",
+    "updatedAt": "2026-12-06T11:03:54.248Z",
+    "updatedBy": "mia"
   }
 ]
