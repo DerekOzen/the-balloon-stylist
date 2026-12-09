@@ -73,10 +73,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "deleted",
     "createdAt": "2026-12-06T10:24:35.899Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-09T11:50:21.878Z",
+    "updatedAt": "2026-12-09T11:53:30.210Z",
     "updatedBy": "mia",
     "isHome": false
   },
