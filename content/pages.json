@@ -4474,10 +4474,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-09T11:43:35.880Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-09T11:43:35.880Z",
+    "updatedAt": "2026-12-09T11:44:34.259Z",
     "updatedBy": "mia"
   }
 ]
