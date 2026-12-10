@@ -1,10 +1,10 @@
 {
-  "name": "Your Business",
-  "tagline": "Quality you can trust",
-  "phone": "",
-  "email": "",
-  "areas": "",
-  "hoursWeek": "Mon–Fri 9am–5pm",
-  "hoursSat": "Closed",
+  "name": "The Balloon Stylist",
+  "tagline": "Custom Balloon Decor Across Sydney",
+  "phone": "0424878212",
+  "email": "info@theballoonstylist.com.au",
+  "areas": "New South Wales",
+  "hoursWeek": "Mon–Sun 7am–7pm",
+  "hoursSat": "7am  - 7pm",
   "siteUrl": "https://theballoonstylist.com.au"
 }
