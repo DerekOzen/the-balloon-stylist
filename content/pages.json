@@ -812,8 +812,10 @@
     "status": "published",
     "createdAt": "2026-12-06T11:03:49.811Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-06T11:15:42.208Z",
-    "updatedBy": "mia"
+    "updatedAt": "2026-12-10T07:43:35.532Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/tbs-private-pastel-balloon-hoops-neon.jpg",
+    "featuredImageAlt": "Pastel balloon hoops around a neon sign on artificial grass"
   },
   {
     "id": "pg-52",
