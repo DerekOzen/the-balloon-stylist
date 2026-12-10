@@ -1700,8 +1700,10 @@
     "status": "published",
     "createdAt": "2026-12-06T11:05:48.466Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-06T11:15:42.208Z",
-    "updatedBy": "mia"
+    "updatedAt": "2026-12-10T07:51:29.317Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/tbs-services-neutral-balloon-garland.jpg",
+    "featuredImageAlt": "Neutral and gold balloon garland styled against a dark wall"
   },
   {
     "id": "pg-99",
