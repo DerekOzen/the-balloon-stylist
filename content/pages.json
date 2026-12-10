@@ -4515,7 +4515,7 @@
   },
   {
     "id": "pg-283",
-    "path": "/test9-home",
+    "path": "/",
     "type": "page",
     "title": "The Balloon Stylist | Sydney Balloon Stylist for Events",
     "seoTitle": "The Balloon Stylist | Sydney Balloon Stylist for Events",
@@ -4526,7 +4526,8 @@
     "status": "published",
     "createdAt": "2026-12-10T06:07:07.194Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T06:07:43.254Z",
-    "updatedBy": "mia"
+    "updatedAt": "2026-12-10T07:03:30.084Z",
+    "updatedBy": "derek",
+    "isHome": true
   }
 ]
