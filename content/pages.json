@@ -548,8 +548,10 @@
     "status": "published",
     "createdAt": "2026-12-06T11:03:45.175Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-06T11:15:42.208Z",
-    "updatedBy": "mia"
+    "updatedAt": "2026-12-10T07:47:22.297Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/tbs-randwick-blue-white-gold-garland-terrace.jpg",
+    "featuredImageAlt": "Blue, white and gold balloon garland around an arched backdrop on a covered terrace"
   },
   {
     "id": "pg-35",
