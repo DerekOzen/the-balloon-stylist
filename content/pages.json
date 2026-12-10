@@ -66,8 +66,10 @@
     "status": "published",
     "createdAt": "2026-12-06T10:24:35.899Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-06T11:15:42.208Z",
-    "updatedBy": "mia"
+    "updatedAt": "2026-12-10T07:45:11.025Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/tbs-guide-arch-rainbow-outdoor.jpg",
+    "featuredImageAlt": "Pastel rainbow balloon arch with unicorn balloons under an outdoor shelter"
   },
   {
     "id": "pg-7",
