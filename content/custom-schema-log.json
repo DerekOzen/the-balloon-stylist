@@ -1,0 +1,23 @@
+{
+  "batches": [
+    {
+      "batchId": "csg-mxh9cmm2-lwju",
+      "at": "2026-12-10T07:50:57.914Z",
+      "count": 3,
+      "changes": [
+        {
+          "path": "/",
+          "newRecordId": "SCHEMA-TBS-001"
+        },
+        {
+          "path": "/our-services",
+          "newRecordId": "SCHEMA-TBS-002"
+        },
+        {
+          "path": "/balloon-garland",
+          "newRecordId": "SCHEMA-TBS-003"
+        }
+      ]
+    }
+  ]
+}
