@@ -4523,10 +4523,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-10T06:07:07.194Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T06:07:07.194Z",
+    "updatedAt": "2026-12-10T06:07:43.254Z",
     "updatedBy": "mia"
   }
 ]
