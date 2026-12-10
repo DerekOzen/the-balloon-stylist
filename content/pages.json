@@ -602,8 +602,10 @@
     "status": "published",
     "createdAt": "2026-12-06T11:03:45.175Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-06T11:15:42.208Z",
-    "updatedBy": "mia"
+    "updatedAt": "2026-12-10T07:47:42.666Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/tbs-greater-parramatta-red-silver-garland-stage.jpg",
+    "featuredImageAlt": "Red, silver and gold balloon garland above a stage"
   },
   {
     "id": "pg-38",
