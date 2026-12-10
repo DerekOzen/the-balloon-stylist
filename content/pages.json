@@ -2540,8 +2540,10 @@
     "status": "published",
     "createdAt": "2026-12-06T11:06:17.953Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-06T11:15:42.208Z",
-    "updatedBy": "mia"
+    "updatedAt": "2026-12-10T08:25:48.925Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/tbs-about-blue-teal-balloon-wall.jpg",
+    "featuredImageAlt": "Blue and teal balloon wall behind a dessert table with macaron towers"
   },
   {
     "id": "pg-145",
