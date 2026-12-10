@@ -4492,8 +4492,10 @@
     "status": "published",
     "createdAt": "2026-12-10T06:07:07.194Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T07:03:34.687Z",
+    "updatedAt": "2026-12-10T07:41:43.205Z",
     "updatedBy": "derek",
-    "isHome": true
+    "isHome": true,
+    "featuredImage": "/uploads/tbs-home-hero-cream-garland-harbour-bridge.jpg",
+    "featuredImageAlt": "Cream and pastel yellow balloon garland on a white arch backdrop beside the harbour, with a costumed performer and the Sydney Harbour Bridge behind"
   }
 ]
