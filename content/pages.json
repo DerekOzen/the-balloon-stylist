@@ -1718,8 +1718,10 @@
     "status": "published",
     "createdAt": "2026-12-06T11:05:48.466Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-06T11:15:42.208Z",
-    "updatedBy": "mia"
+    "updatedAt": "2026-12-10T07:51:35.529Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/tbs-northern-beaches-boat-balloons.jpg",
+    "featuredImageAlt": "Navy, white and gold balloon garland on the deck of a boat at a marina"
   },
   {
     "id": "pg-100",
