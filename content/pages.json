@@ -1772,8 +1772,10 @@
     "status": "published",
     "createdAt": "2026-12-06T11:05:48.466Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-06T11:15:42.208Z",
-    "updatedBy": "mia"
+    "updatedAt": "2026-12-10T07:51:58.781Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/tbs-kirrawee-pastel-arch-dessert-cart.jpg",
+    "featuredImageAlt": "Pastel balloon arch over a white dessert cart with a gold foil number 1"
   },
   {
     "id": "pg-103",
@@ -1788,8 +1790,10 @@
     "status": "published",
     "createdAt": "2026-12-06T11:05:48.466Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-06T11:15:42.208Z",
-    "updatedBy": "mia"
+    "updatedAt": "2026-12-10T07:52:05.118Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/tbs-north-sydney-party-large-white-balloons.jpg",
+    "featuredImageAlt": "Cluster of large white balloons on a timber deck"
   },
   {
     "id": "pg-104",
@@ -4675,21 +4679,5 @@
     "isHome": true,
     "featuredImage": "/uploads/tbs-home-hero-cream-garland-harbour-bridge.jpg",
     "featuredImageAlt": "Cream and pastel yellow balloon garland on a white arch backdrop beside the harbour, with a costumed performer and the Sydney Harbour Bridge behind"
-  },
-  {
-    "id": "pg-284",
-    "path": "/thank-you",
-    "type": "page",
-    "title": "Thank You",
-    "seoTitle": "Thank You | The Balloon Stylist",
-    "seoDescription": "Thank you for your enquiry. The Balloon Stylist will come back to you with a quote.",
-    "layout": "mockup",
-    "headerPartId": "header-1",
-    "footerPartId": "footer-1",
-    "status": "draft",
-    "updatedAt": "2026-12-10T07:52:00.186Z",
-    "updatedBy": "derek",
-    "createdAt": "2026-12-10T07:52:00.186Z",
-    "createdBy": "derek"
   }
 ]
