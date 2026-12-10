@@ -4512,5 +4512,21 @@
     "createdBy": "mia",
     "updatedAt": "2026-12-10T01:23:22.963Z",
     "updatedBy": "mia"
+  },
+  {
+    "id": "pg-283",
+    "path": "/test9-home",
+    "type": "page",
+    "title": "The Balloon Stylist | Sydney Balloon Stylist for Events",
+    "seoTitle": "The Balloon Stylist | Sydney Balloon Stylist for Events",
+    "seoDescription": "The Balloon Stylist is Evra Ozen's Sydney balloon styling business. Custom balloon decor for birthdays, showers, weddings and corporate events. Enquire now.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-10T06:07:07.194Z",
+    "createdBy": "mia",
+    "updatedAt": "2026-12-10T06:07:07.194Z",
+    "updatedBy": "mia"
   }
 ]
