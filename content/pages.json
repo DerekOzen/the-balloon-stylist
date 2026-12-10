@@ -1628,8 +1628,10 @@
     "status": "published",
     "createdAt": "2026-12-06T11:05:43.759Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-06T11:15:42.208Z",
-    "updatedBy": "mia"
+    "updatedAt": "2026-12-10T07:50:51.692Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/tbs-castle-hill-pink-garland-light-up-30.jpg",
+    "featuredImageAlt": "Pink and white balloon garland over a dessert table beside a light up number 30"
   },
   {
     "id": "pg-95",
@@ -4659,21 +4661,5 @@
     "isHome": true,
     "featuredImage": "/uploads/tbs-home-hero-cream-garland-harbour-bridge.jpg",
     "featuredImageAlt": "Cream and pastel yellow balloon garland on a white arch backdrop beside the harbour, with a costumed performer and the Sydney Harbour Bridge behind"
-  },
-  {
-    "id": "pg-284",
-    "path": "/thank-you",
-    "type": "page",
-    "title": "Thank You",
-    "seoTitle": "Thank You | The Balloon Stylist",
-    "seoDescription": "Thank you for your enquiry. The Balloon Stylist will come back to you with a quote.",
-    "layout": "mockup",
-    "headerPartId": "header-1",
-    "footerPartId": "footer-1",
-    "status": "draft",
-    "updatedAt": "2026-12-10T07:50:48.577Z",
-    "updatedBy": "derek",
-    "createdAt": "2026-12-10T07:50:48.577Z",
-    "createdBy": "derek"
   }
 ]
