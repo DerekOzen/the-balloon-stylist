@@ -4661,5 +4661,22 @@
     "isHome": true,
     "featuredImage": "/uploads/tbs-home-hero-cream-garland-harbour-bridge.jpg",
     "featuredImageAlt": "Cream and pastel yellow balloon garland on a white arch backdrop beside the harbour, with a costumed performer and the Sydney Harbour Bridge behind"
+  },
+  {
+    "id": "pg-284",
+    "path": "/thank-you",
+    "type": "page",
+    "title": "Thank You",
+    "seoTitle": "Thank You | The Balloon Stylist",
+    "seoDescription": "Thank you for your enquiry. The Balloon Stylist will come back to you with a quote.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "published",
+    "updatedAt": "2026-12-10T07:51:03.171Z",
+    "updatedBy": "derek",
+    "createdAt": "2026-12-10T07:50:48.577Z",
+    "createdBy": "derek",
+    "noindex": true
   }
 ]
