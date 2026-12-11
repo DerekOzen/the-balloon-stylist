@@ -871,5 +871,488 @@
     "auditedAt": "2026-12-11T05:26:59.968Z",
     "auditedBy": "alper",
     "model": "claude-sonnet-5-5"
+  },
+  "pg-15": {
+    "pageId": "pg-15",
+    "path": "/portfolio-item/childrens-birthdays-balloons",
+    "score": 58,
+    "summary": "A concise, readable gallery page with a clean single H1 and a decent title and meta, but it is thin at 167 words, lacks answer-first definitions, a data table, FAQ content and E-E-A-T proof, and its schema and title overlap with sibling pages.",
+    "suggestedTitle": "Kids Birthday Balloons Sydney | Themed Party Balloon Ideas",
+    "suggestedMeta": "Browse kids birthday balloon themes by The Balloon Stylist: unicorn, dinosaur, jungle and under the sea styling across Sydney. Send your date and suburb for a quote.",
+    "schemaRecommendation": "Replace the generic Organization with a LocalBusiness (service-area, no street address unless verified) plus Service schema for children's birthday balloon styling, keep ImageGallery and BreadcrumbList, and add FAQPage only if a visible FAQ is added and mirrored verbatim.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "At about 167 words the page is very thin for a kids birthday balloon styling page and delivers little information gain beyond the photos.",
+        "fix": "Expand to a researched depth benchmarked against the live top 3 with sections on popular themes, age ideas, indoor vs park setups, lead times and what is included.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "No answer-first section: the H2s open with general statements rather than a direct 40-60 word answer, and the core entity (what the service is, where it is offered) is not defined near the top.",
+        "fix": "Open each H2 with a self-contained 40-60 word answer and add a one-sentence definition of the kids birthday balloon styling service and Sydney coverage under the H1.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "There is no comparison or decision table on this page.",
+        "fix": "Add a real HTML table under a question-style H2, such as which balloon style suits which age, budget or venue, with only verified figures, not an image.",
+        "rule": "M14"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "Only two H2s and no H3s or question-style headings, so the page misses the questions parents search (cost, how far ahead to book, indoor vs outdoor, balloon bouquet vs garland).",
+        "fix": "Research the live question set and add real H2/H3 headings with answer-first copy, plus a visible FAQ.",
+        "rule": "M10"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "Schema is only Organization, ImageGallery and BreadcrumbList, with no Service or LocalBusiness describing the kids party balloon offering, and the generic Organization is likely shared across pages.",
+        "fix": "Add page-specific Service schema (and LocalBusiness as a service-area business) and make the Organization schema carry real sameAs profiles.",
+        "rule": "M2"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The title pattern '{Topic} Balloons | ...' is near-twin with portfolio siblings such as /portfolio-item/first-birthday ('First Birthday Balloons') and /balloons-for-private-events ('Birthday Balloon Decorations Sydney'), and 'kids birthday balloons' may overlap with /party-balloons ('bouquets for kids parties' link).",
+        "fix": "Keep this page owning 'kids birthday balloons/themes' only, avoid birthday-decoration phrasing used on /balloons-for-private-events, and make the title distinct with a Sydney qualifier.",
+        "rule": "M7"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Only two internal links ('balloon bouquets for kids parties', 'browse all gallery categories'), with no links to the first birthday, milestone birthday or event styling pages where those topics arise.",
+        "fix": "Weave exact-match anchors in prose to /portfolio-item/first-birthday, /portfolio-item/milestone-birthdays and /event-styling at the sentences discussing them, visibly styled, and keep each target linked once.",
+        "rule": "M9"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "No visible experience or trust evidence such as real reviews, years of experience, insurance, a named stylist, or real job details for these children's parties.",
+        "fix": "Add verified trust elements and real client reviews from the connected Google profile, and add captions to the photos naming the suburb and theme only where true; confirm facts with the client.",
+        "rule": "M16"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The current title ('Kids Birthday Balloons | Party Themes in Photos') has no location and is less specific than sibling titles, weakening local relevance for a Sydney service-area business.",
+        "fix": "Add 'Sydney' to the title while staying within about 60 characters.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 150 characters and reads as a feature list ('unicorn arches, dinosaur and jungle themes...'), with a weak call to action and no location.",
+        "fix": "Rewrite to about 150-160 characters with the Sydney service area, a clear benefit and a call to action to send a date and suburb.",
+        "rule": "M8"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The intro line 'Possibly the most exciting milestone for parents...' is generic filler that looks like leftover template copy, and the page has 22 images with no stated alt text or captions in the excerpt.",
+        "fix": "Replace it with a specific, answer-first intro, and give every image descriptive alt text plus explicit width/height and lazy-loading below the fold.",
+        "rule": "M17"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "The page implies delivery and styling services and a quote process; claims about coverage, lead time or pricing, if added, are unverified.",
+        "fix": "Verify with the client any statements on service area, delivery, set-up, lead times and pricing before publishing them, and do not add a street address.",
+        "rule": "M21"
+      }
+    ],
+    "auditedAt": "2026-12-11T05:27:20.181Z",
+    "auditedBy": "alper",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-16": {
+    "pageId": "pg-16",
+    "path": "/portfolio-item/corporate-balloons",
+    "score": 52,
+    "summary": "A thin, 166-word gallery page with a decent title, one H1 and basic schema, but it lacks a comparison table, answer-first sections, E-E-A-T proof, body-woven links and keyword separation from the corporate events sibling.",
+    "suggestedTitle": "Corporate Balloon Gallery | Store Openings & Media Walls",
+    "suggestedMeta": "Browse corporate balloon installs by The Balloon Stylist: store opening arches, media walls, ceiling displays and venue pieces across Sydney. Request a quote.",
+    "schemaRecommendation": "Keep ImageGallery and BreadcrumbList, but replace the generic Organization with LocalBusiness (service area Sydney, sameAs to real profiles). Consider adding Service schema only if a visible service description is added; do not add FAQPage unless visible FAQs are added.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The page is only about 166 words, with two short H2 sections, which is almost certainly thinner than the top-ranking corporate balloon gallery pages.",
+        "fix": "Benchmark the live top 3 for 'corporate balloon gallery' and add researched sections (venue types, install formats, lead times, what a brief needs) to match or beat their depth with real specifics.",
+        "rule": "M15"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The page targets 'corporate balloons' and sits close to /balloons-for-corporate-events (Balloons for Corporate Events | Sydney Balloon Styling), and the body points to a 'corporate balloon styling service page' that competes for the same theme.",
+        "fix": "Keep this page as the gallery/informational-visual owner of 'corporate balloon gallery', leave the commercial 'corporate balloon styling' term to /balloons-for-corporate-events, and link to it with exact-match anchor text.",
+        "rule": "M12"
+      },
+      {
+        "category": "links",
+        "severity": "high",
+        "issue": "The link to the corporate service page is plain text with no clear descriptive anchor, and the 'gallery of other events' reference does not link visibly to /gallery or sibling galleries.",
+        "fix": "Weave exact-match, visibly styled anchors into the prose, e.g. 'corporate balloon styling' to /balloons-for-corporate-events and 'balloon gallery' to /gallery, plus relevant sibling gallery pages.",
+        "rule": "M9"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "There is no comparison or decision table, and the headings have no question-style H2/H3 that open with a direct 40-60 word answer.",
+        "fix": "Add a real HTML table (e.g. install type vs best venue vs typical lead time or what to supply) under a question-style H2 such as 'Which corporate balloon install suits my venue?', opened by a direct answer.",
+        "rule": "M14"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "Only two H2s exist and neither is a researched question; there are no H3s covering store openings, media walls, ceilings and launches separately, even though the H1 promises them.",
+        "fix": "Add H2/H3s drawn from live question research (e.g. balloon arch for store opening, balloon wall for media backdrop, ceiling balloons for function rooms), each opening answer-first.",
+        "rule": "M10"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "There are no visible trust signals: no named stylist or author, no insurance statement, no real client or review proof, and no job details for the installs shown.",
+        "fix": "Add a named stylist byline, real captions (venue, brand, date) and verified insurance or client facts supplied by the client; do not invent any.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The core entity is defined in the first sentence, but the page opens with a generic marketing line ('Balloons aren't just for special events...') that adds no information gain.",
+        "fix": "Replace the filler with specifics: install types, typical sizes, brand colour matching and venue access requirements.",
+        "rule": "M15"
+      },
+      {
+        "category": "technical",
+        "severity": "medium",
+        "issue": "The breadcrumb text reads 'Corporate Corporate Balloon Gallery', repeating the word, and the visible H1 text is duplicated in the breadcrumb label.",
+        "fix": "Fix the breadcrumb label to 'Corporate' or 'Corporate Balloon Gallery' once, and make the BreadcrumbList schema match.",
+        "rule": "M24"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "Schema lists Organization rather than LocalBusiness for a Sydney service-area business, and nothing indicates sameAs or a service-area declaration.",
+        "fix": "Use LocalBusiness with areaServed Sydney and sameAs to real social/GBP profiles; avoid asserting a street address unless the client confirms one.",
+        "rule": "M2"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "19 images are present but there is no evidence of explicit width/height, lazy loading or descriptive alt text on the gallery images.",
+        "fix": "Ensure every image has width/height, below-the-fold images lazy-load and alt text describes the install (e.g. 'balloon arch at store opening in Sydney').",
+        "rule": "M17"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The current title is about 53 chars and good, but 'Venue and Event Installs' is generic; the meta ends with a weak CTA and is near the sibling /gallery meta style.",
+        "fix": "Lead the title with the page's own keyword plus a specific proof term, and make the meta carry a distinct, location-aware CTA.",
+        "rule": "M7"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "Claims such as 'ask about yours' and the references to access, timing and insurance imply capabilities and coverage that the page does not substantiate.",
+        "fix": "Verify with the client the insurance, access and timing claims before publishing, and add only confirmed details.",
+        "rule": "M21"
+      }
+    ],
+    "auditedAt": "2026-12-11T05:27:36.585Z",
+    "auditedBy": "alper",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-17": {
+    "pageId": "pg-17",
+    "path": "/portfolio-item/first-birthday",
+    "score": 58,
+    "summary": "A short, thin portfolio page with a decent unique title and a single H1, but it has no comparison table, no FAQ or Service schema, no real E-E-A-T proof, only about 149 words, and its title and meta are not tuned to a clear primary keyword or location.",
+    "suggestedTitle": "First Birthday Balloons Sydney | Hoops, Carts and Cake Tables",
+    "suggestedMeta": "First birthday balloon styling in Sydney: garlands on hoops, dessert carts, a big number 1 and play corners. See real set-ups, then send your date for a quote.",
+    "schemaRecommendation": "Keep BreadcrumbList and ImageGallery. Replace the generic Organization with LocalBusiness (service-area, no street address unless the client confirms one), and add a Service schema for first birthday balloon styling. If a visible FAQ is added, add FAQPage schema that mirrors it verbatim.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The page has only about 149 words and one short paragraph under each H2, so it is far too thin to compete with the ranking pages for first birthday balloon terms.",
+        "fix": "Benchmark the live top 3 for the primary term, then expand with researched sections such as themes and colours, what is included, set-up and delivery, and how far ahead to book.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "There is no comparison or decision table, although every money or service page needs at least one real data table.",
+        "fix": "Add a semantic HTML table under a question-style H2, for example 'Which first birthday set-up suits my space?' comparing hoop backdrop, dessert cart and play corner by space, guest count and styling. Use no invented prices.",
+        "rule": "M14"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The H2s are generic ('Cake tables, hoops and carts', 'Getting a first birthday quote') and do not reflect the questions parents search. Sections also open with description, not a direct 40-60 word answer.",
+        "fix": "Rewrite the H2s as researched question headings and open each with a direct answer. Add a sentence near the top that defines the service (first birthday balloon styling in Sydney).",
+        "rule": "M10"
+      },
+      {
+        "category": "schema",
+        "severity": "high",
+        "issue": "The schema covers only Organization, ImageGallery and BreadcrumbList. There is no LocalBusiness or Service schema for this offer, and no FAQPage because the page has no FAQ.",
+        "fix": "Add a page-specific Service (or LocalBusiness) schema. Add visible answer-first FAQs and a matching FAQPage block.",
+        "rule": "M2"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The page has no FAQ section, so it misses the full question universe for first birthday balloons, such as lead time, delivery, cost drivers and indoor versus outdoor use.",
+        "fix": "Add at least 6 researched, answer-first FAQs drawn from live People Also Ask and keyword research, with matching FAQPage schema.",
+        "rule": "M19"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "There are only two internal links, 'first birthday and private event styling' and 'the rest of the gallery', and both sit in a closing sentence. None link to the relevant money pages with exact-match anchors at the point the topic is discussed.",
+        "fix": "Weave exact-match anchors from the KET into the body prose, for example 'balloon garland' to /balloon-garland and 'kids birthday balloons' to /portfolio-item/childrens-birthdays-balloons. Make sure the links are visibly styled.",
+        "rule": "M9"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title has no location and is close in shape to sibling portfolio titles such as 'Kids Birthday Balloons | Party Themes in Photos' and 'Milestone Birthday Balloons | 16th to 50th in Photos'.",
+        "fix": "Add Sydney, use the primary keyword first, and keep the title unique and at or under 60 characters. Check that it does not carry the keyword owned by /portfolio-item/childrens-birthdays-balloons.",
+        "rule": "M7"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The primary term 'first birthday balloons' overlaps with /portfolio-item/childrens-birthdays-balloons ('Kids Birthday Balloons') and /balloons-for-private-events ('Birthday Balloon Decorations Sydney').",
+        "fix": "Confirm in the KET that each page owns a distinct primary term. Position this page for 'first birthday' specifically and send broader birthday terms to the other pages through links.",
+        "rule": "M12"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The page shows no E-E-A-T proof such as years of experience, real client reviews, a guarantee or a named stylist, and the only trust element is a phone number.",
+        "fix": "Add a real review, years trading or a job count, but only if the client verifies them. Do not fabricate anything.",
+        "rule": "M16"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is a near-restatement of the H1 intro sentence ('First birthday balloons by The Balloon Stylist: garlands on hoops, dessert carts...') and lacks a location or a specific reason to click.",
+        "fix": "Rewrite it with the Sydney location, the service types, and a call to action in 150-160 characters.",
+        "rule": "M8"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "The page carries 10 images but only about 149 words. It is not confirmed that every image has width/height, descriptive alt text and lazy loading.",
+        "fix": "Check that each image has explicit width and height, keyword-relevant alt text, and loading=lazy below the fold.",
+        "rule": "M17"
+      }
+    ],
+    "auditedAt": "2026-12-11T05:27:50.991Z",
+    "auditedBy": "alper",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-18": {
+    "pageId": "pg-18",
+    "path": "/portfolio-item/milestone-birthdays",
+    "score": 58,
+    "summary": "A short portfolio gallery page with a unique title and meta and valid headings, but it is thin at 156 words, has no comparison table, carries schema that does not describe the topic, and has weak, partly un-woven internal linking.",
+    "suggestedTitle": "Milestone Birthday Balloons Sydney | 21st, 30th, 40th",
+    "suggestedMeta": "Milestone birthday balloons in Sydney for 18ths, 21sts, 30ths, 40ths and 50ths, with light up numbers and garlands. See real set-ups and request a quote.",
+    "schemaRecommendation": "Keep BreadcrumbList and ImageGallery, but replace the generic Organization block with a page-specific LocalBusiness or Service entity (milestone birthday balloon styling, Sydney service area) and add real alt text and captions for the images. No FAQPage is present, so add one only if visible FAQs are added, and mirror them verbatim.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The page has only about 156 words and two short H2 sections, which is thin for a page targeting milestone birthday balloons and gives no information gain over competing pages.",
+        "fix": "Benchmark the live top 3 for this term, then expand with researched sections (which milestone ages suit which styles, sizing and install time, delivery and set-up areas) using only facts the client confirms.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "There is no comparison or decision table on the page.",
+        "fix": "Add a real semantic table under a question-style H2, for example which setup suits which milestone (light up number only, number plus garlands, full backdrop) using only verified details, with no invented prices.",
+        "rule": "M14"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "Sections do not open with a direct 40-60 word answer, and the page never defines its core service (milestone birthday balloon styling) in one sentence near the top.",
+        "fix": "Open each H2 with a self-contained answer and add a one-sentence definition of the service right after the H1.",
+        "rule": "M15"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "Headings are generic and few, and the H2s do not cover the questions customers ask (cost factors, ages, hire vs buy, lead time, delivery area).",
+        "fix": "Research the live question universe for milestone birthday balloons and turn it into real H2/H3 headings and FAQs.",
+        "rule": "M10"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "Schema types are Organization, ImageGallery and BreadcrumbList, so the Organization block looks generic and no Service or LocalBusiness entity describes what is offered.",
+        "fix": "Add page-specific Service/LocalBusiness schema with this page's own name and description, and confirm the Organization block carries sameAs links to real profiles.",
+        "rule": "M2"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Internal links are bunched into one sentence ('light up numbers and event styling', 'browse the gallery') and the gallery link is generic and not placed where the topic is discussed. The garland mention is not linked to the balloon garland page.",
+        "fix": "Weave exact-match anchors at the point of discussion, for example link 'balloon garland' in the garland sentence to /balloon-garland, and make sure all links are visibly styled hyperlinks.",
+        "rule": "M9"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title does not carry the Sydney location and uses 'Photos' filler, though it is distinct from the siblings and about 52 characters.",
+        "fix": "Use a title with the primary keyword and Sydney, such as the suggested one, while keeping it under 60 characters.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is nearly a copy of the first body sentence and does not mention Sydney or what makes the page distinct.",
+        "fix": "Rewrite the meta so it differs from the on-page intro and includes the location and a clear call to action, within 160 characters.",
+        "rule": "M8"
+      },
+      {
+        "category": "cannibalisation",
+        "severity": "low",
+        "issue": "The page mentions 'light up numbers' and 'event styling', which overlap with sibling service pages, and /balloons-for-private-events targets 'Birthday Balloon Decorations Sydney', which could compete on birthday intent.",
+        "fix": "Keep this page's primary term to 'milestone birthday balloons' and link to the private events page with its exact anchor so it reads as canonical.",
+        "rule": "M12"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "There are no visible trust signals such as real reviews, years of experience, a named stylist, or insurance or safety details.",
+        "fix": "Add genuine experience evidence and real GBP reviews only after the client supplies them, and do not invent any figures.",
+        "rule": "M16"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "The page has 20 images but little text, and image dimensions and lazy-loading cannot be confirmed from the audit data.",
+        "fix": "Check that every image has width and height, below-the-fold images are lazy-loaded and each has descriptive alt text.",
+        "rule": "M17"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "The 'light up numbers' hire offering and the 'we will come back with a quote' promise are asserted without any visible pricing or turnaround basis.",
+        "fix": "Verify with the client that these services are offered and that the response claim is accurate before keeping them.",
+        "rule": "M21"
+      }
+    ],
+    "auditedAt": "2026-12-11T05:28:04.985Z",
+    "auditedBy": "alper",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-19": {
+    "pageId": "pg-19",
+    "path": "/portfolio-item/special-events",
+    "score": 52,
+    "summary": "A thin, 162-word gallery page with a decent single H1 and a unique-looking title, but it has no table, no FAQ, no Service schema, no E-E-A-T proof, weak answer-first copy and an unlinked-looking body, and it sits among near-twin portfolio pages.",
+    "suggestedTitle": "Christening Balloons Sydney | Baptism Hoops & Garlands",
+    "suggestedMeta": "Christening and baptism balloon styling in Sydney: name hoops, garlands and cake plinths in white, gold, navy or soft blue. See real set-ups and request a quote.",
+    "schemaRecommendation": "Keep BreadcrumbList and ImageGallery. Replace the generic Organization with a LocalBusiness (Sydney service area, no street address unless verified) plus a Service schema for christening and special event balloon styling. Add FAQPage only if a visible FAQ is added, mirroring it verbatim. Add Organization sameAs only to real profiles.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The page is only about 162 words with two short H2 sections, far thinner than a service page needs to compete for christening balloon terms.",
+        "fix": "Benchmark the live top 3 for 'christening balloons Sydney', then expand with researched sections (palette ideas, what a package includes, setup and collection timing, venue types, lead time) and add specifics competitors omit.",
+        "rule": "M10/M15"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "No comparison or decision table exists on a page that targets a commercial service.",
+        "fix": "Add a real semantic table under a question-style H2, such as 'Which christening balloon set-up suits my event?' comparing hoop, garland, plinth and backdrop options by space, style and lead time, using only verified facts and no invented prices.",
+        "rule": "M14"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "Sections do not open with a direct 40-60 word answer. The page never defines the service in one sentence near the top, and the intro is a generic filler line ('perfect decor to compliment such a special event').",
+        "fix": "Open with a one-sentence definition of the christening balloon service and the area served, then start each H2 with a 40-60 word direct answer to the question it poses.",
+        "rule": "M15"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "Headings are short and generic ('Timing a christening install'), and not question-phrased. The H1 includes 'Other Special Events', which dilutes a single primary intent, and there are no H3s.",
+        "fix": "Rewrite H2s as researched, question-style headings (for example 'How far ahead should I book christening balloons?') and add H3s. Focus the H1 on christening balloons and give other special events their own sections or pages.",
+        "rule": "M10/M27"
+      },
+      {
+        "category": "schema",
+        "severity": "high",
+        "issue": "Schema is Organization, ImageGallery and BreadcrumbList only. There is no Service or LocalBusiness markup describing the christening offering, and no FAQPage.",
+        "fix": "Add page-specific Service (and LocalBusiness) JSON-LD with the page's own name and description, and add FAQPage only when matching visible FAQs are added.",
+        "rule": "M2/M24"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The body contains only two generic internal links ('balloons for christenings and family events' and 'gallery home') in a closing sentence, with no contextual links to related service or location pages where those topics are discussed.",
+        "fix": "Weave exact-match, visibly styled anchors into the prose where relevant, such as the garland service page ('balloon garland hire'), event styling and the relevant area hubs, inside the site container and not inside any other link.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The page uses a gallery-style title formula shared across portfolio siblings (for example 'First Birthday Balloons | Cake Table and Hoop Ideas', 'Bridal Shower Balloons | Photo Ideas...'), and the /balloons-for-private-events page could compete for family-occasion intent.",
+        "fix": "Keep the unique 'christening / baptism' primary term in the title, avoid the shared 'X | Photo Ideas' pattern, and make sure /balloons-for-private-events and /event-styling do not carry christening as a supporting keyword.",
+        "rule": "M7/M12"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "There is no visible proof of experience or trust: no named stylist, no real reviews, no insurance or experience detail, and no mention of how many christenings have been styled.",
+        "fix": "Add genuine, client-verified experience details and real GBP reviews if available, and a named stylist byline. Do not invent figures or testimonials.",
+        "rule": "M16"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The page mentions 'our own photos' and says 'we will come back with a quote', and the phone number 0424 878 212 appears. None of this is confirmed in a fact register.",
+        "fix": "Verify with the client that the photos are their own work and that the quote turnaround and contact details are correct. Record these in the Client Fact Register before publishing.",
+        "rule": "M21"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description (about 150 chars) is acceptable and unique, but it does not mention Sydney or the service area and is gallery-led rather than benefit-led.",
+        "fix": "Include the Sydney location and a clearer call to action, keeping it within about 160 characters.",
+        "rule": "M7/M8"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "There are 18 images with a very short text body. Alt text, explicit width/height and lazy-loading cannot be confirmed from the audit data.",
+        "fix": "Confirm each image has descriptive alt text, explicit width and height, and loading=lazy below the fold, and that all are served from /uploads/ with lowercase hyphenated file names.",
+        "rule": "M17/M28/M29"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The delivered H2 list and excerpt show no em or en dashes, but the page structure could not be fully checked for dashes in image alt text or schema.",
+        "fix": "Scan alt text, titles, schema descriptions and any new copy for em or en dashes and replace them with hyphens or commas.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-11T05:28:21.180Z",
+    "auditedBy": "alper",
+    "model": "claude-sonnet-5-5"
   }
 }
