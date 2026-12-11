@@ -5133,5 +5133,21 @@
     "updatedAt": "2026-12-11T02:52:53.640Z",
     "updatedBy": "alper",
     "isHome": true
+  },
+  {
+    "id": "pg-288",
+    "path": "/about-us-2",
+    "type": "page",
+    "title": "About The Balloon Stylist | Evra, Lead Stylist",
+    "seoTitle": "About The Balloon Stylist | Evra, Lead Stylist",
+    "seoDescription": "Meet Evra, Lead Stylist at The Balloon Stylist. Ten years of balloon styling designed and installed for weddings, birthdays and corporate events.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-11T03:10:14.582Z",
+    "createdBy": "alper",
+    "updatedAt": "2026-12-11T03:10:14.582Z",
+    "updatedBy": "alper"
   }
 ]
