@@ -5049,7 +5049,7 @@
   },
   {
     "id": "pg-283",
-    "path": "/",
+    "path": "/the-balloon-stylist-sydney-balloon-stylist-for-events",
     "type": "page",
     "title": "The Balloon Stylist | Sydney Balloon Stylist for Events",
     "seoTitle": "The Balloon Stylist | Sydney Balloon Stylist for Events",
@@ -5060,15 +5060,15 @@
     "status": "published",
     "createdAt": "2026-12-10T06:07:07.194Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T07:41:43.205Z",
+    "updatedAt": "2026-12-11T00:50:15.449Z",
     "updatedBy": "derek",
-    "isHome": true,
+    "isHome": false,
     "featuredImage": "/uploads/tbs-home-hero-cream-garland-harbour-bridge.jpg",
     "featuredImageAlt": "Cream and pastel yellow balloon garland on a white arch backdrop beside the harbour, with a costumed performer and the Sydney Harbour Bridge behind"
   },
   {
     "id": "pg-284",
-    "path": "/test10-home",
+    "path": "/",
     "type": "page",
     "title": "The Balloon Stylist | Sydney Balloon Stylist for Events",
     "seoTitle": "The Balloon Stylist | Sydney Balloon Stylist for Events",
@@ -5076,11 +5076,12 @@
     "layout": "mockup",
     "headerPartId": null,
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-11T00:49:55.608Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:49:55.608Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T00:50:15.449Z",
+    "updatedBy": "derek",
+    "isHome": true
   },
   {
     "id": "pg-285",
