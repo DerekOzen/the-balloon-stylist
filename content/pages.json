@@ -333,13 +333,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T11:03:45.175Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T07:42:52.818Z",
-    "updatedBy": "derek",
+    "updatedAt": "2026-12-11T03:17:40.271Z",
+    "updatedBy": "alper",
     "featuredImage": "/uploads/tbs-contact-white-silver-balloon-garland.jpg",
-    "featuredImageAlt": "White and silver balloon garland with white plinths"
+    "featuredImageAlt": "White and silver balloon garland with white plinths",
+    "isHome": false
   },
   {
     "id": "pg-22",
@@ -694,13 +695,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T11:03:45.175Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T07:42:08.298Z",
-    "updatedBy": "derek",
+    "updatedAt": "2026-12-11T03:17:40.271Z",
+    "updatedBy": "alper",
     "featuredImage": "/uploads/tbs-parramatta-blue-navy-garland-table.jpg",
-    "featuredImageAlt": "Blue, navy and white balloon garland beside a white table"
+    "featuredImageAlt": "Blue, navy and white balloon garland beside a white table",
+    "isHome": false
   },
   {
     "id": "pg-42",
@@ -712,13 +714,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T11:03:45.175Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T07:42:14.569Z",
-    "updatedBy": "derek",
+    "updatedAt": "2026-12-11T03:17:40.271Z",
+    "updatedBy": "alper",
     "featuredImage": "/uploads/tbs-randwick-blue-white-gold-garland-terrace.jpg",
-    "featuredImageAlt": "Blue, white and gold balloon garland around an arched backdrop on a covered terrace"
+    "featuredImageAlt": "Blue, white and gold balloon garland around an arched backdrop on a covered terrace",
+    "isHome": false
   },
   {
     "id": "pg-43",
@@ -730,13 +733,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T11:03:45.175Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T07:42:20.997Z",
-    "updatedBy": "derek",
+    "updatedAt": "2026-12-11T03:17:40.271Z",
+    "updatedBy": "alper",
     "featuredImage": "/uploads/tbs-north-sydney-black-gold-garland-entrance.jpg",
-    "featuredImageAlt": "Black, gold and silver balloon garland at the entrance of a sandstone building"
+    "featuredImageAlt": "Black, gold and silver balloon garland at the entrance of a sandstone building",
+    "isHome": false
   },
   {
     "id": "pg-44",
@@ -748,13 +752,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T11:03:45.175Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T07:42:27.222Z",
-    "updatedBy": "derek",
+    "updatedAt": "2026-12-11T03:17:40.271Z",
+    "updatedBy": "alper",
     "featuredImage": "/uploads/tbs-garland-pastel-sandstone-entrance.jpg",
-    "featuredImageAlt": "Pastel balloon garland arching over a bench outside a sandstone building"
+    "featuredImageAlt": "Pastel balloon garland arching over a bench outside a sandstone building",
+    "isHome": false
   },
   {
     "id": "pg-45",
@@ -766,13 +771,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T11:03:49.811Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T07:42:33.049Z",
-    "updatedBy": "derek",
+    "updatedAt": "2026-12-11T03:17:40.271Z",
+    "updatedBy": "alper",
     "featuredImage": "/uploads/tbs-guide-arch-rainbow-outdoor.jpg",
-    "featuredImageAlt": "Pastel rainbow balloon arch with unicorn balloons under an outdoor shelter"
+    "featuredImageAlt": "Pastel rainbow balloon arch with unicorn balloons under an outdoor shelter",
+    "isHome": false
   },
   {
     "id": "pg-46",
@@ -784,13 +790,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T11:03:49.811Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T07:42:46.662Z",
-    "updatedBy": "derek",
+    "updatedAt": "2026-12-11T03:17:40.271Z",
+    "updatedBy": "alper",
     "featuredImage": "/uploads/tbs-castle-hill-pink-garland-light-up-30.jpg",
-    "featuredImageAlt": "Pink and white balloon garland over a dessert table beside a light up number 30"
+    "featuredImageAlt": "Pink and white balloon garland over a dessert table beside a light up number 30",
+    "isHome": false
   },
   {
     "id": "pg-47",
