@@ -1061,13 +1061,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T11:03:49.811Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T07:45:44.491Z",
-    "updatedBy": "derek",
+    "updatedAt": "2026-12-11T03:18:23.155Z",
+    "updatedBy": "alper",
     "featuredImage": "/uploads/tbs-services-neutral-balloon-garland.jpg",
-    "featuredImageAlt": "Neutral and gold balloon garland styled against a dark wall"
+    "featuredImageAlt": "Neutral and gold balloon garland styled against a dark wall",
+    "isHome": false
   },
   {
     "id": "pg-62",
