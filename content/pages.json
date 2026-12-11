@@ -5096,7 +5096,8 @@
     "status": "published",
     "createdAt": "2026-12-11T00:49:55.608Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T01:26:30.128Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-11T01:29:13.702Z",
+    "updatedBy": "derek",
+    "noindex": true
   }
 ]
