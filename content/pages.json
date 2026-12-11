@@ -5102,7 +5102,7 @@
   },
   {
     "id": "pg-286",
-    "path": "/",
+    "path": "/the-balloon-stylist-sydney-balloon-stylist-for-events-2",
     "type": "page",
     "title": "The Balloon Stylist | Sydney Balloon Stylist for Events",
     "seoTitle": "The Balloon Stylist | Sydney Balloon Stylist for Events",
@@ -5113,13 +5113,13 @@
     "status": "published",
     "createdAt": "2026-12-11T02:40:30.828Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-11T02:42:49.080Z",
+    "updatedAt": "2026-12-11T02:52:53.640Z",
     "updatedBy": "alper",
-    "isHome": true
+    "isHome": false
   },
   {
     "id": "pg-287",
-    "path": "/test13-home",
+    "path": "/",
     "type": "page",
     "title": "The Balloon Stylist | Sydney Balloon Stylist for Events",
     "seoTitle": "The Balloon Stylist | Sydney Balloon Stylist for Events",
@@ -5130,7 +5130,8 @@
     "status": "published",
     "createdAt": "2026-12-11T02:49:52.940Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-11T02:51:01.967Z",
-    "updatedBy": "alper"
+    "updatedAt": "2026-12-11T02:52:53.640Z",
+    "updatedBy": "alper",
+    "isHome": true
   }
 ]
