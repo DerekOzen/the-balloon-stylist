@@ -5111,7 +5111,9 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-11T01:29:13.702Z",
     "updatedBy": "derek",
-    "noindex": true
+    "noindex": true,
+    "featuredImage": "/uploads/tbs-gallery-weddings-proposals.jpg",
+    "featuredImageAlt": "Wedding and proposal styling by The Balloon Stylist"
   },
   {
     "id": "pg-286",
@@ -5145,7 +5147,9 @@
     "createdBy": "alper",
     "updatedAt": "2026-12-11T02:52:53.640Z",
     "updatedBy": "alper",
-    "isHome": true
+    "isHome": true,
+    "featuredImage": "/uploads/tbs-home-hero-cream-garland-harbour-bridge.jpg",
+    "featuredImageAlt": "Cream and pastel yellow balloon garland on a white arch backdrop beside the harbour, with a costumed performer and the Sydney Harbour Bridge behind"
   },
   {
     "id": "pg-288",
@@ -5161,7 +5165,9 @@
     "createdAt": "2026-12-11T03:10:14.582Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-11T03:12:49.754Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/tbs-about-blue-teal-balloon-wall.jpg",
+    "featuredImageAlt": "Blue and teal balloon wall behind a dessert table with macaron towers"
   },
   {
     "id": "pg-289",
@@ -5177,7 +5183,9 @@
     "createdAt": "2026-12-11T03:20:14.613Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-11T03:21:02.203Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/tbs-parramatta-blue-navy-garland-table.jpg",
+    "featuredImageAlt": "Blue, navy and white balloon garland beside a white table"
   },
   {
     "id": "pg-290",
@@ -5193,7 +5201,9 @@
     "createdAt": "2026-12-11T03:20:14.613Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-11T03:21:02.203Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/tbs-randwick-blue-white-gold-garland-terrace.jpg",
+    "featuredImageAlt": "Blue, white and gold balloon garland around an arched backdrop on a covered terrace"
   },
   {
     "id": "pg-291",
@@ -5209,7 +5219,9 @@
     "createdAt": "2026-12-11T03:20:14.613Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-11T03:21:02.203Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/tbs-north-sydney-black-gold-garland-entrance.jpg",
+    "featuredImageAlt": "Black, gold and silver balloon garland at the entrance of a sandstone building"
   },
   {
     "id": "pg-292",
@@ -5225,7 +5237,9 @@
     "createdAt": "2026-12-11T03:20:14.613Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-11T03:21:02.203Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/tbs-garland-pastel-sandstone-entrance.jpg",
+    "featuredImageAlt": "Pastel balloon garland arching over a bench outside a sandstone building"
   },
   {
     "id": "pg-293",
@@ -5241,7 +5255,9 @@
     "createdAt": "2026-12-11T03:20:14.613Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-11T03:21:02.203Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/tbs-guide-arch-rainbow-outdoor.jpg",
+    "featuredImageAlt": "Pastel rainbow balloon arch with unicorn balloons under an outdoor shelter"
   },
   {
     "id": "pg-294",
@@ -5257,7 +5273,9 @@
     "createdAt": "2026-12-11T03:20:14.613Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-11T03:21:02.203Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/tbs-castle-hill-pink-garland-light-up-30.jpg",
+    "featuredImageAlt": "Pink and white balloon garland over a dessert table beside a light up number 30"
   },
   {
     "id": "pg-295",
@@ -5273,7 +5291,9 @@
     "createdAt": "2026-12-11T03:20:14.613Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-11T03:21:02.203Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/tbs-contact-white-silver-balloon-garland.jpg",
+    "featuredImageAlt": "White and silver balloon garland with white plinths"
   },
   {
     "id": "pg-296",
@@ -5289,7 +5309,9 @@
     "createdAt": "2026-12-11T03:20:14.613Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-11T03:21:02.203Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/tbs-sutherland-shire-blue-gold-column-waterfront-room.jpg",
+    "featuredImageAlt": "Blue, white and gold balloon column with cartoon dog cut-outs in a room overlooking the water"
   },
   {
     "id": "pg-297",
@@ -5322,7 +5344,9 @@
     "createdAt": "2026-12-11T03:34:08.904Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-11T03:34:27.005Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/tbs-blog-peach-balloons-dessert-table.jpg",
+    "featuredImageAlt": "Peach, brown and cream balloons beside a dessert table"
   },
   {
     "id": "pg-299",
@@ -5338,7 +5362,9 @@
     "createdAt": "2026-12-11T03:34:08.904Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-11T03:34:27.005Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/tbs-guide-arch-rainbow-outdoor.jpg",
+    "featuredImageAlt": "Pastel rainbow balloon arch with unicorn balloons under an outdoor shelter"
   },
   {
     "id": "pg-300",
@@ -5354,7 +5380,9 @@
     "createdAt": "2026-12-11T03:34:08.904Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-11T03:34:27.005Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/tbs-guide-garland-gold-hoop-dessert-table.jpg",
+    "featuredImageAlt": "Coral, navy and gold balloon garland on a gold hoop behind a dessert table"
   },
   {
     "id": "pg-301",
@@ -5370,6 +5398,8 @@
     "createdAt": "2026-12-11T03:34:08.904Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-11T03:34:27.005Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/tbs-services-neutral-balloon-garland.jpg",
+    "featuredImageAlt": "Neutral and gold balloon garland styled against a dark wall"
   }
 ]
