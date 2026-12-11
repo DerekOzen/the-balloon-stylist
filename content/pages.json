@@ -5116,5 +5116,21 @@
     "updatedAt": "2026-12-11T02:42:49.080Z",
     "updatedBy": "alper",
     "isHome": true
+  },
+  {
+    "id": "pg-287",
+    "path": "/test13-home",
+    "type": "page",
+    "title": "The Balloon Stylist | Sydney Balloon Stylist for Events",
+    "seoTitle": "The Balloon Stylist | Sydney Balloon Stylist for Events",
+    "seoDescription": "The Balloon Stylist is a Sydney balloon styling studio led by Evra. Balloon styling designed and installed for weddings, birthdays and corporate events.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-11T02:49:52.940Z",
+    "createdBy": "alper",
+    "updatedAt": "2026-12-11T02:49:52.940Z",
+    "updatedBy": "alper"
   }
 ]
