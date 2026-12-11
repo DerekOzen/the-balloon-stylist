@@ -1,0 +1,378 @@
+{
+  "pg-1": {
+    "pageId": "pg-1",
+    "path": "/balloon-garland",
+    "score": 78,
+    "summary": "A strong, answer-first money page with a real comparison table, one H1 and full schema, but the title/meta trim, a possible sibling overlap with the garland location pages, thin visible E-E-A-T proof, and several claims needing client verification hold it back.",
+    "suggestedTitle": "Balloon Garland Hire Sydney | Styled & Installed",
+    "suggestedMeta": "Balloon garland hire in Sydney: custom colours, designed, delivered and installed at your home or venue. See garland styles, what affects price and how to book.",
+    "schemaRecommendation": "Keep LocalBusiness, BreadcrumbList, Service and FAQPage. Confirm FAQPage mirrors every visible FAQ verbatim (the last answer, 'What happens to the garland after the event?', is cut off in the excerpt, so verify it). Service should carry areaServed Greater Sydney and a page-specific description. Add Organization sameAs only if real profiles exist.",
+    "findings": [
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title has no location term ('Sydney') even though the page targets Greater Sydney, while sibling titles such as 'Balloon Garland North Sydney' and 'Balloon Garland Blacktown' do carry one.",
+        "fix": "Add Sydney to the title, e.g. 'Balloon Garland Hire Sydney | Styled & Installed', keeping it under 60 characters.",
+        "rule": "M7"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "This page's primary term 'balloon garland hire' sits close to /balloon-garland-north-sydney ('Balloon Garland North Sydney | Garlands & Arches Sydney Wide') and /balloon-garland-blacktown, and the North Sydney title claims 'Sydney Wide', which overlaps this page's scope.",
+        "fix": "Keep this page as the owner of the generic 'balloon garland hire' term and strip 'Sydney Wide' from the North Sydney title so it owns only its local term; check that no sibling lists 'balloon garland hire' as a supporting keyword.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The H1 'Balloon Garland Hire: Styled, Delivered and Installed' and the title share near-identical wording, and the sibling garland pages may reuse a formula title/H1 pattern.",
+        "fix": "Compare the H1s of the garland location pages and give each a distinct H1 with its own local angle, leaving this page as the generic head-term owner.",
+        "rule": "M12"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta is about 150 characters and ends with a generic 'See styles, sizes and how to book' call, and it has no Sydney term in a prominent position.",
+        "fix": "Use the suggested meta, which leads with the keyword and location and keeps the length near 160.",
+        "rule": "M7/M8"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page states 'The Balloon Stylist has been in business for 10 years' and 'Public liability insured' as trust badges, and says the garland is 'yours to keep'.",
+        "fix": "Verify the 10-year figure, the insurance, and the keep-the-garland policy with the client against the fact register before publishing.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "Claims of 'a few days notice', 'Pickup or delivery', delivery on the day, and 'weekends and the weeks before Christmas book out first' are operational promises that may be unverified.",
+        "fix": "Confirm lead times, pickup/delivery availability and peak-season wording with the client and record them in the fact register.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "Visible E-E-A-T is limited to three short badges; there is no named person, no real review or testimonial, and no photographed example of an actual install in the body excerpt.",
+        "fix": "Add a short named stylist byline or credential line, real GBP reviews (only if real) and captioned real install photos with suburb and event type.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The cost section gives only factors and says 'we do not publish prices', and there is no cost table, so the page offers little information gain on price beyond what competitors typically say.",
+        "fix": "Add a cost-factor table (length, finish, add-ons, access) with client-approved indicative ranges, or a 'what changes the quote' table, if the client signs off.",
+        "rule": "M14/M15"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Internal links to event styling, the cost guide, the longevity guide and the Sydney garland examples are woven in, but the excerpt shows the 'areas we install in' link and the garland location pages (North Sydney, Blacktown) are only linked generically rather than by exact anchor to each page.",
+        "fix": "Link the specific garland location pages in the 'Where we install garlands' paragraph using exact-match anchors such as 'balloon garland North Sydney' and 'balloon garland Blacktown', and confirm every link is visibly styled.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "Headings such as 'Where we install garlands' and 'Balloon garland hire questions' are fairly generic and several sections lack question-style phrasing that suits AI extraction.",
+        "fix": "Rephrase to question-style headings, e.g. 'Where in Sydney do you install balloon garlands?', keeping the primary keyword visible.",
+        "rule": "M10/M15"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "The page has 5 images but the excerpt does not show alt text, explicit width/height or lazy-loading, so layout shift and image SEO cannot be confirmed.",
+        "fix": "Check that every image has descriptive alt text, width/height attributes and lazy-loading below the fold.",
+        "rule": "M17"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "No em or en dashes appear in the visible excerpt, but the truncated FAQ and schema text could not be fully checked.",
+        "fix": "Scan the full body, meta, alt text and JSON-LD for em or en dashes and replace them with hyphens or commas.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-11T05:24:06.482Z",
+    "auditedBy": "alper",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-2": {
+    "pageId": "pg-2",
+    "path": "/balloon-garland-north-sydney",
+    "score": 72,
+    "summary": "A strong, locally specific garland page with a table, FAQ, schema and real access detail, but it is held back by a primary keyword that is partly awkward, thin answer-first lead-ins, an over-long title, a likely overlap with sibling garland and North Shore pages, and several claims to verify with the client.",
+    "suggestedTitle": "Balloon Garland North Sydney | Offices, Venues, Homes",
+    "suggestedMeta": "Balloon garlands for North Sydney offices, venues and apartments, built and installed on site by The Balloon Stylist. Send your date and building for a quote.",
+    "schemaRecommendation": "Keep LocalBusiness (service-area, no street address unless confirmed), Service, BreadcrumbList and FAQPage. Check the FAQPage markup mirrors all six visible FAQs word for word, that the Service areaServed lists North Sydney and its listed suburbs, and that no opening hours or address appear in schema unless confirmed by the client.",
+    "findings": [
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title is about 63 characters and its second half ('Garlands & Arches Sydney Wide') carries 'arches' and 'Sydney wide', which belong to other pages' terms (/balloon-garland, balloon arch content).",
+        "fix": "Shorten to about 55 characters built from the page's own term and location, e.g. 'Balloon Garland North Sydney | Offices, Venues, Homes'.",
+        "rule": "M7"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The page targets 'balloon garland North Sydney' but also seeds 'balloon garland Sydney', 'balloon garlands Sydney wide' and 'balloon arch Sydney', which compete with /balloon-garland and the Sydney-wide pages.",
+        "fix": "Keep the Sydney-wide phrases out of this page's own targeting and link to /balloon-garland with the exact anchor instead of repeating its head terms.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "This page overlaps /balloons-north-shore (North Sydney is in its title) and /balloons-sydney-city (offices, venues, apartments) in audience and wording.",
+        "fix": "Keep North Sydney garland specifics here and make /balloons-north-shore own the broad North Shore term, with distinct headings and no shared 'offices, venues and homes' phrasing.",
+        "rule": "M12"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The opening reads awkwardly ('A balloon garland Sydney offices, venues and homes can book...') and the bolted-on sentence 'If you searched for a balloon garland North Sydney wide' is a keyword-stuffed line.",
+        "fix": "Rewrite the lead as a clean 40-60 word definition that uses 'balloon garland North Sydney' verbatim, and delete the 'if you searched' sentence.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "Several sections (Garlands or arches, How a quote is worked out) start with explanation rather than a direct 40-60 word answer, and the 768-word page is not shown to match the depth of top-ranking pages.",
+        "fix": "Open each H2 with a self-contained answer, and benchmark depth against the live top 3 before adding specifics such as typical set-up windows or building-access examples.",
+        "rule": "M15"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Links are woven into prose, which is good, but the 'Also installing across Sydney' block reads as a link cluster and 'balloons on the North Shore' is a loose anchor for /balloons-north-shore.",
+        "fix": "Use exact-match anchors at the point the topic arises (e.g. 'balloons North Shore') and fold the closing links into sentences about the listed suburbs.",
+        "rule": "M9"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The 'North Sydney on the map' H2 holds only an embed with no copy, and the 'Also installing across Sydney' H2 is generic.",
+        "fix": "Add one sentence of local coverage text under the map and reword the H2 to name the suburbs covered.",
+        "rule": "M10"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "Claims such as '10 years in business', 'Public liability insured', 'a few days notice' and 'up in under an hour' are asserted without any visible source.",
+        "fix": "Verify each with the client and add insurance or certificate detail where permitted.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The FAQ states that the garland is the customer's to keep and that frames and hired pieces are collected, and that big pieces are quoted without published prices; these are policy claims.",
+        "fix": "Confirm collection, ownership and pricing policy with the client before publishing.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "There are no visible reviews, named stylist, licence or insurance certificate, or real North Sydney job photos on the page.",
+        "fix": "Add a real North Sydney or CBD job with a photo and genuine reviews from the connected Google Business Profile, only if the client confirms they exist.",
+        "rule": "M16"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "Schema types are present but cannot be checked here against the visible FAQs and service-area claims.",
+        "fix": "Regenerate FAQPage from the visible FAQ text and confirm Service and LocalBusiness fields are the page's own, with no inherited template text.",
+        "rule": "M24"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The comparison table covers garland versus arch but no cost-factor or access decision table is shown, though the page discusses both.",
+        "fix": "Optionally turn the quote-factors list into a small table (factor, what changes, what to send) to improve AEO extraction.",
+        "rule": "M14"
+      }
+    ],
+    "auditedAt": "2026-12-11T05:24:21.087Z",
+    "auditedBy": "alper",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-7": {
+    "pageId": "pg-7",
+    "path": "/party-balloons",
+    "score": 72,
+    "summary": "A solid, answer-first money page with a real comparison table, matching schema types and clear honesty about having no shopfront, but it has a cannibalisation risk with the Penrith, Northern Beaches and hub pages, body links are sparse, and E-E-A-T claims need verifying.",
+    "suggestedTitle": "Party Balloons Sydney | Helium Bouquets, Pickup & Delivery",
+    "suggestedMeta": "Order party balloons in Sydney: helium bouquets in custom colours, made fresh and picked up or delivered. A few days notice is usually enough. Get a quote.",
+    "schemaRecommendation": "Keep LocalBusiness (service-area, no street address), Service, BreadcrumbList and FAQPage. Confirm the FAQPage JSON-LD mirrors all 7 visible FAQ questions and answers verbatim, and that Service areaServed lists Greater Sydney rather than a street address. Add Organization sameAs to real profiles if absent.",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The title and primary term 'party balloons Sydney' sit in the same formula as /party-balloons-penrith, /party-balloons-vaucluse and ~60 other 'Party Balloons {Suburb}' siblings, and the body names Penrith and Northern Beaches terms, risking overlap with /balloons-northern-beaches and /party-balloons-penrith.",
+        "fix": "Confirm this page alone owns 'party balloons Sydney' and 'helium balloons Sydney', keep suburb-specific terms off its title and H2s, and remove the supporting-keyword overlap with the Penrith and Northern Beaches pages.",
+        "rule": "M7/M12"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Body prose carries only about four internal links (garland, event styling, delivery areas, Northern Beaches, Penrith) and none to birthday, baby shower or corporate pages where those topics are mentioned.",
+        "fix": "Weave exact-match anchors into the sentences that mention birthdays, new babies, graduations and venues, linking once per target to /balloons-for-private-events, /portfolio-item/baby-shower-balloons and similar pages.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The 'Pickup and delivery areas' section links only to Northern Beaches and Penrith, leaving out the other district hubs (Inner West, Hills, Eastern Suburbs, North Shore) that sibling pages cover, which leaves them thin on inbound links.",
+        "fix": "Add descriptive in-prose anchors to the main district hubs in that section's sentences, each linked once.",
+        "rule": "M11"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "Claims such as '10 years in business', 'Public liability insured' and 'A few days notice' appear as trust badges without visible proof or a source.",
+        "fix": "Verify with the client that the 10 years, insurance and notice period are accurate and in the fact register before leaving them live.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The page says 'If your party is this weekend, call and we will tell you what is possible' and 'collected by arrangement', which implies short-notice and pickup-location capability that may not be confirmed.",
+        "fix": "Confirm with the client that same-week and weekend orders and the pickup arrangement are real, and confirm the 0424 number is the intended contact.",
+        "rule": "M21/2.12"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "No visible licence, insurance certificate detail, named stylist or real customer review appears on the page, so trust rests on three short badges.",
+        "fix": "Add real reviews pulled from the connected Google Business Profile, a named person with a credential line, and evidence of experience, using only verified facts.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The price section lists cost factors but gives no indicative range or minimum order, so searchers asking 'how much' get no concrete answer.",
+        "fix": "Add an approved price guide or a cost-factor table marked 'guide only, not a quote', but only if the client supplies the figures; do not invent them.",
+        "rule": "M15/M14"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The 'Where can I buy helium balloons in Sydney?' and 'How long do helium balloons last?' answers repeat in the FAQ, duplicating content within the page.",
+        "fix": "Vary the FAQ wording or drop the duplicated questions, and keep each answer-first at about 40-60 words.",
+        "rule": "M15"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "Some H2s are generic ('What you can order', 'Party balloon questions'), and the page has no H2 about number or letter balloons or birthday ideas, which are covered only in the FAQ.",
+        "fix": "Rename H2s to researched, question-style wording and surface number and letter balloons and birthday themes as their own H3s.",
+        "rule": "M10/M27"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title is about 58 characters and fits, but it shares the 'Party Balloons {X} | ...' pattern with dozens of sibling titles.",
+        "fix": "Keep the title but ensure the other 60+ sibling suburb titles do not reuse 'Helium Bouquets' or 'Delivery' as a fixed formula.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta is about 150 characters and ends with 'See what to order and the notice we need', which is weak and has no call to action.",
+        "fix": "Rewrite it with a clear CTA and a differentiator such as 'made fresh to order' and 'get a quote'.",
+        "rule": "M7/M8"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "Schema types are listed, but FAQPage parity with the 7 visible questions and absence of a street address in LocalBusiness are not verifiable from the excerpt.",
+        "fix": "Run a FAQ-to-schema text diff and confirm LocalBusiness uses areaServed with no street address.",
+        "rule": "M24/M2"
+      }
+    ],
+    "auditedAt": "2026-12-11T05:25:07.791Z",
+    "auditedBy": "alper",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-8": {
+    "pageId": "pg-8",
+    "path": "/party-balloons-penrith",
+    "score": 72,
+    "summary": "A solid local service page with a real comparison table, a locally specific heat section, answer-first FAQs and complete schema types, held back by thin internal linking, no local proof, name-swap style headings, awkward keyword phrasing, unverified claims and overlap with the Penrith district hub.",
+    "schemaRecommendation": "Keep LocalBusiness, Service, BreadcrumbList and FAQPage. Confirm the FAQPage JSON-LD mirrors the six visible Q&As word for word. Confirm LocalBusiness is a service-area entity with areaServed set to the Penrith suburbs and no street address. Include opening hours only if the client confirms them.",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The Penrith page lists the same suburb set (Glenmore Park, St Marys and others) and echoes the title of the sibling /balloons-penrith-district (\"St Marys to Glenmore Park\"), so the two pages compete for Penrith-area terms.",
+        "fix": "Keep this page on Penrith suburb intent with its own local detail, move the broader suburb spread to the district hub, and keep one exact-match anchor from here to the hub.",
+        "rule": "M12"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "There is no local proof block such as recent Penrith jobs with real photos and short write-ups, no real Penrith reviews and no named person, so the page reads as a generic suburb page.",
+        "fix": "Add a \"recent jobs in Penrith\" grid of /uploads/ image slots and real GBP review quotes from Penrith customers, with the handoff notes kept in the image manifest only.",
+        "rule": "M18"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The Balloon garlands and Balloon arches H3s carry no internal link to /balloon-garland or any other garland or arch page, while only three in-body links exist.",
+        "fix": "Weave exact-match anchors such as \"balloon garlands\" into the sentences under those H3s, linking to the garland page, with each target linked once and visibly styled.",
+        "rule": "M9"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "The anchors \"Read about event styling\" and \"Order helium bouquets for pickup or delivery\" are padded with filler words rather than being descriptive exact-match anchors.",
+        "fix": "Use tight anchors such as \"event styling\" (to /event-styling) and \"helium balloon bouquets\" (to /party-balloons) inside the prose sentence.",
+        "rule": "M11"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "H2s such as \"Getting a quote for a Penrith order\", \"Penrith on the map\" and \"Penrith balloon questions\" look like a place-name formula that is likely repeated across the ~60 sibling area pages.",
+        "fix": "Rewrite these headings with Penrith-specific wording and different phrasing from the Vaucluse and other area pages (for example around venue access, event timing or a Penrith-specific question), and make sure the KET heading set matches.",
+        "rule": "M27"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The opening copy forces the keyword unnaturally (\"the balloons Penrith hosts can order\" appears twice, and \"Balloon delivery Penrith wide\"), and no one-sentence definition of the service leads the page.",
+        "fix": "Open with a plain 40-60 word answer that states what is offered and where, and reword the repeated \"balloons Penrith hosts\" phrasing into natural sentences.",
+        "rule": "M15"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The page claims \"10 years in business\", \"Public liability insured\", delivery \"in minutes\", \"collected by arrangement\" and \"Usually several days indoors\" with no visible proof.",
+        "fix": "Verify each claim with the client against the fact register, then show the insurance certificate or a licence line and soften or remove any claim that cannot be backed.",
+        "rule": "M21"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "\"Indoors with air conditioning, none of this is a problem\" overpromises, and the heat section is the only strongly local detail beyond the suburb list.",
+        "fix": "Soften the wording to \"much less of an issue\" and add one or two more verifiable Penrith specifics, such as common venue types or access notes for local halls.",
+        "rule": "M15"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "The trust strip shows claims only, with no accreditation, no visible reviews on the page and no certificate.",
+        "fix": "Add real GBP review quotes (never reworded) and a link or badge for the insurance certificate if the client approves it.",
+        "rule": "M16"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title is well sized at about 53 characters, but \"Helium Balloons and Delivery\" overlaps the generic /party-balloons title (\"Helium Bouquets, Pickup & Delivery\").",
+        "fix": "Check that the title keyword ownership does not clash with /party-balloons and, if it does, lean on \"Penrith\" plus a local angle.",
+        "rule": "M7"
+      }
+    ],
+    "auditedAt": "2026-12-11T05:25:34.201Z",
+    "auditedBy": "alper",
+    "model": "claude-sonnet-5-5"
+  }
+}
