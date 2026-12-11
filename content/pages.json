@@ -1010,13 +1010,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T11:03:49.811Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T07:45:04.384Z",
-    "updatedBy": "derek",
+    "updatedAt": "2026-12-11T03:31:18.665Z",
+    "updatedBy": "alper",
     "featuredImage": "/uploads/tbs-blog-peach-balloons-dessert-table.jpg",
-    "featuredImageAlt": "Peach, brown and cream balloons beside a dessert table"
+    "featuredImageAlt": "Peach, brown and cream balloons beside a dessert table",
+    "isHome": false
   },
   {
     "id": "pg-59",
