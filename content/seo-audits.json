@@ -374,5 +374,502 @@
     "auditedAt": "2026-12-11T05:25:34.201Z",
     "auditedBy": "alper",
     "model": "claude-sonnet-5-5"
+  },
+  "pg-9": {
+    "pageId": "pg-9",
+    "path": "/party-balloons-vaucluse",
+    "score": 68,
+    "summary": "A distinctive, locally researched Vaucluse page with schema, a real table and an answer-first FAQ, but it is held back by a keyword-stuffed opener and awkward body prose, a stray broken sentence, thin answer-first section leads, unsupported claims to verify, and a missing sentence break near the end.",
+    "suggestedTitle": "Party Balloons Vaucluse | Harbour Homes & Garden Parties",
+    "suggestedMeta": "Party balloons in Vaucluse and Watsons Bay: helium bouquets, garlands and arches for harbour homes, apartments and garden parties. Request a quote today.",
+    "schemaRecommendation": "Keep LocalBusiness (service-area, no street address), Service, BreadcrumbList and FAQPage. Confirm the FAQPage JSON-LD mirrors the six visible Q&As verbatim, that Service areaServed lists Vaucluse and Watsons Bay, and that no opening hours are included unless confirmed by the client.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The opening line 'Quietly and on time is how The Balloon Stylist delivers the party balloons Vaucluse households order' is awkward and forces the keyword in, and the page never defines the service plainly in one answer-first sentence near the top.",
+        "fix": "Rewrite the lead as a direct 40-60 word answer, e.g. 'The Balloon Stylist delivers and installs party balloons in Vaucluse and Watsons Bay: helium bouquets, garlands and arches for harbour homes, apartments and garden parties.'",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "Body copy forces keywords unnaturally ('We deliver balloons Vaucluse wide', 'the helium balloons Vaucluse hosts order'), which reads as stuffing and breaks the sentence grammar.",
+        "fix": "Reword to natural phrasing such as 'We deliver across Vaucluse' and 'the helium balloons Vaucluse hosts order are scaled up', keeping exact terms only where they read naturally.",
+        "rule": "M22"
+      },
+      {
+        "category": "links",
+        "severity": "high",
+        "issue": "The internal links appear as clipped fragments ('Double Bay, Bondi and Bellevue Hill are in balloons in Vaucluse, Rose Bay and the Eastern Suburbs'), a garbled sentence, and no clear exact-match anchors to sibling money pages such as /balloon-garland, /event-styling or /party-balloons are visible in the prose.",
+        "fix": "Repair the sentence and weave descriptive exact-match anchors into the section prose, e.g. 'balloon garlands' to /balloon-garland, 'event styling' to /event-styling, 'party balloons Sydney' to /party-balloons, and 'balloons Eastern Suburbs' to /balloons-eastern-suburbs.",
+        "rule": "M9"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "Several H2s are vague or generic ('The peninsula at the end of the road', 'Vaucluse on the map', 'Vaucluse quotes: discretion, access, detail') and the service H3s sit under 'Pieces for grand rooms' with one-line stubs, so they do not match the questions searchers ask.",
+        "fix": "Rephrase H2s around real intents (e.g. 'How do balloon deliveries work on the South Head peninsula?', 'How do we quote balloons in Vaucluse?') and expand each H3 with an answer-first sentence or two of specifics.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The H3 service blocks (garlands, arches, event styling, bouquets) are one-liners with no pricing factors, lead times or sizes, so the page offers little information gain over the sibling area pages.",
+        "fix": "Add specific Vaucluse details per piece, such as ceiling-height scaling, staircase garland length ranges (only if the client confirms them), and what a quote depends on.",
+        "rule": "M15"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The page shares the 'Party Balloons {Suburb} | {descriptor}' title formula and a similar section structure with about 50 sibling suburb pages, and its supporting terms overlap /party-balloons and /balloons-eastern-suburbs.",
+        "fix": "Keep the unique harbour-home angle in title and headings, avoid repeating the parent hub's primary term 'balloons Eastern Suburbs' as an owned keyword, and run the paragraph-level near-duplicate check against sibling suburb pages (e.g. /party-balloons-bondi, /party-balloons-balmain).",
+        "rule": "M7/M12"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The trust strip claims '10 years in business', 'Public liability insured', 'A few days notice', 'Pickup or delivery', and the page promises 'quietly and on time' and arrival by any entrance, none verified here.",
+        "fix": "To verify with the client: years in business, insurance cover and certificate, lead times, and pickup availability, then keep only confirmed claims.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "No named person, review, licence detail or real Vaucluse job evidence is visible; the page has no local proof block such as a recent jobs grid or real photos from the area.",
+        "fix": "Add a 'recent jobs in Vaucluse' block with real photos and short write-ups, and a real GBP review only if one from the area exists (never fabricated).",
+        "rule": "M18"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The current title is about 59 characters, which is fine, but 'Harbour Homes and Garden Parties' uses 'and' where an ampersand would save space, and the descriptor does not signal helium or delivery.",
+        "fix": "Use the suggested title or a similar variant that keeps the Vaucluse + party balloons term first.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 158 characters, but it lacks a call to action and lists 'freestanding pieces' that the page body treats as a historic-house-only option.",
+        "fix": "Use the suggested meta with a clear call to action and consistent service wording.",
+        "rule": "M8"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "Image count is 3, and it is unclear whether each has a unique /uploads/ filename, explicit width and height, and descriptive alt text; the hero should not be shared with sibling suburb pages.",
+        "fix": "Confirm unique lowercase-hyphen filenames under /uploads/, explicit width/height, lazy-loading below the fold and a Vaucluse-specific hero image.",
+        "rule": "M17"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The 'Home / Service Areas / Eastern Suburbs / Vaucluse' breadcrumb is present, but a link back up to the Eastern Suburbs hub should be confirmed as a contextual body link, not only breadcrumb.",
+        "fix": "Include a body-prose link up to /balloons-eastern-suburbs using its exact anchor, in the 'Vaucluse on the map' section.",
+        "rule": "M11"
+      }
+    ],
+    "auditedAt": "2026-12-11T05:25:58.929Z",
+    "auditedBy": "alper",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-10": {
+    "pageId": "pg-10",
+    "path": "/portfolio-item/wedding-balloons",
+    "score": 48,
+    "summary": "A thin, 145-word gallery page with a sound title and H1, but no table, no answer-first definition, no FAQs, a bare link strip in place of woven links, and a sibling title overlap with the gallery and event styling pages.",
+    "suggestedTitle": "Wedding Balloons Sydney | Floral Hearts and Proposals",
+    "suggestedMeta": "Wedding balloons and proposal styling in Sydney: floral hearts, staircase garlands and reception arches by The Balloon Stylist. View photos, then request a quote.",
+    "schemaRecommendation": "Keep BreadcrumbList and ImageGallery. Replace the generic Organization with a page-specific Service (wedding and proposal balloon styling, Sydney area) or LocalBusiness with areaServed and sameAs. Add FAQPage only if a visible FAQ is added, mirroring it verbatim.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The page is only about 145 words and is a thin photo gallery stub compared with what a ranking wedding or proposal balloon page would carry.",
+        "fix": "Benchmark the live top 3 for wedding balloons Sydney and expand with researched sections on styles, venues, timing, lead times and what drives the price.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "There is no answer-first opening: the page never defines wedding or proposal balloon styling in a direct 40-60 word answer, and the sections start with description rather than a direct answer.",
+        "fix": "Open the page and each H2 with a self-contained 40-60 word answer covering what is styled, where, and how to book.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The page has no comparison or decision table (hasTable is false), so it misses the table needed for AI Overview and snippet extraction.",
+        "fix": "Add a real HTML table under a question H2, such as which wedding or proposal set-up suits which venue, with real details only (no invented prices).",
+        "rule": "M14"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Internal links are limited to two in a closing sentence, 'floral walls, hearts and event styling' and 'the whole gallery', which reads like a related-links strip rather than links woven in where the topic is discussed.",
+        "fix": "Weave exact-match anchors into the relevant prose, for example link the floral heart passage to the event styling page and the garland passage to the balloon garland page, each styled visibly.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The two H2s are generic and no question-style headings reflect what couples actually search (cost, how far ahead to book, indoor vs outdoor, venues).",
+        "fix": "Rewrite the H2/H3 set from live question research, such as 'How much do wedding balloons cost in Sydney?' and 'Can balloons be used outdoors at a wedding?', each opening with a direct answer.",
+        "rule": "M10/M19"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "There is no FAQ section, although the wedding and proposal topic generates many commercial questions (lead time, outdoor wind, delivery, pricing).",
+        "fix": "Add 6 or more researched FAQs with answer-first replies, backed by matching FAQPage JSON-LD that mirrors them verbatim.",
+        "rule": "M15/M2"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "Schema is Organization, ImageGallery and BreadcrumbList only, with no page-specific Service or LocalBusiness describing the wedding and proposal styling offer.",
+        "fix": "Add a Service schema (or LocalBusiness with areaServed) written for this page, and make sure the Organization carries real sameAs profiles.",
+        "rule": "M2/M24"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The page sits close to /gallery, /event-styling and /portfolio-item/cake-flowers (titled as engagement balloons), and the meta description matches the H1 intro copy word for word.",
+        "fix": "Keep the primary term as wedding and proposal balloons only, differentiate the meta from the on-page intro, and link up to /event-styling with the exact anchor for hearts and walls.",
+        "rule": "M7/M12"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title lacks the location (Sydney) that the sibling pages use, so it misses the local modifier; it is otherwise unique and about 55 characters.",
+        "fix": "Add Sydney to the title, for example 'Wedding Balloons Sydney | Floral Hearts and Proposals'.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta duplicates the intro paragraph verbatim, has no location, and ends with the vague 'ask us' rather than a clear call to action.",
+        "fix": "Rewrite the meta with Sydney and a quote CTA, within 150-160 characters, and make it distinct from the body copy.",
+        "rule": "M8"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "The page shows no on-page trust proof such as experience evidence, real reviews, or a named stylist, and no visible updated date.",
+        "fix": "Add verified experience details and real reviews from the connected Google Business Profile, plus a named stylist byline, only where the client confirms them.",
+        "rule": "M16"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "The claim of 'floral hearts by the harbour' and the implied outdoor and harbour-side availability may not be verified for all locations.",
+        "fix": "Verify with the client that harbour-side and outdoor wedding set-ups are real, offered services before keeping those claims.",
+        "rule": "M21"
+      }
+    ],
+    "auditedAt": "2026-12-11T05:26:13.403Z",
+    "auditedBy": "alper",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-12": {
+    "pageId": "pg-12",
+    "path": "/portfolio-item/baby-shower-balloons",
+    "score": 58,
+    "summary": "A clear gallery page with a unique title, one H1 and its own keyword, but it is thin at 169 words, has no data table, no FAQ, weak E-E-A-T, and a primary term that overlaps with the private-events page and the gallery hub.",
+    "suggestedTitle": "Baby Shower Balloons Sydney | Real Set-ups and Ideas",
+    "suggestedMeta": "Baby shower balloons in Sydney from The Balloon Stylist. See real hoops, garlands and baby block set-ups, then request a quote in your colours and date.",
+    "schemaRecommendation": "Keep BreadcrumbList and ImageGallery, add a Service or LocalBusiness schema for baby shower balloon styling that matches the visible content, and add FAQPage only once a visible FAQ is added and mirrored verbatim. Check that the Organization block is the page's own and carries sameAs to the real profiles.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "At 169 words the page is far thinner than a money or service page should be, with only two short H2 sections and no researched question universe.",
+        "fix": "Benchmark the live top 3 for baby shower balloons Sydney, then add researched sections on colour palettes, sizes and what is included, delivery and setup, lead time, and how to choose between a hoop, a garland and baby blocks.",
+        "rule": "M10/M15/7.4"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "There is no comparison or decision table, although the page serves a commercial intent where customers weigh options.",
+        "fix": "Add a real semantic table under a question-style H2, such as 'Which baby shower balloon set-up suits my space?' (hoop vs garland vs baby blocks vs bouquet), using only facts the client confirms.",
+        "rule": "M14"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "There is no FAQ section, so the page misses answer-first question coverage for cost, timing, colours and delivery that baby shower searchers ask.",
+        "fix": "Add 5 to 6 researched FAQs, each opening with a direct 40-60 word answer, and mirror them in FAQPage schema.",
+        "rule": "M15/M19"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The H2s read as a template. 'Booking baby shower balloons' is generic and the page does not define its core entity or answer first beneath each heading.",
+        "fix": "Rewrite the H2/H3s from the real question set (for example 'What colours work for a baby shower balloon set-up?') and open each section with a 40-60 word direct answer.",
+        "rule": "M10/M15"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The primary term 'baby shower decorations Sydney' and the body link to 'balloons for baby showers and other private events' overlap with /balloons-for-private-events, titled 'Birthday Balloon Decorations Sydney | Private Events', and with the /gallery hub.",
+        "fix": "Confirm in the KET that this page owns baby shower balloons exclusively, keep the private events page off baby shower terms, and use a distinct anchor in the link to that page.",
+        "rule": "M12/M7"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Internal links are limited to one generic phrase to the private-events page and one to the gallery, with none to relevant siblings such as /portfolio-item/bridal-showers, /portfolio-item/first-birthday or /party-balloons.",
+        "fix": "Weave descriptive exact-match anchors into the body where each topic is discussed (for example first birthday balloons, bridal shower balloons), each linked once and visibly styled.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title style ('X Sydney | Y') is close to its siblings' formulas, and 'Balloon Photo Gallery' dilutes the commercial 'baby shower balloons' term.",
+        "fix": "Use a title that leads with the page's own primary keyword and keep it distinct from the sibling pattern, for example the suggested title.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is acceptable but ends on a weak call to action ('ask for it in your colours') and has no clear differentiator or the offer.",
+        "fix": "Use the suggested meta, which names the real services and a clear next step and stays within 160 characters.",
+        "rule": "M7/M8"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The page shows no visible experience or trust evidence, such as the years in business, real review quotes, a named stylist or a guarantee, beyond a phone number.",
+        "fix": "Add a short verified experience line and real GBP review excerpts only if the client confirms them, and a named stylist byline if available.",
+        "rule": "M16"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "Schema includes Organization, ImageGallery and BreadcrumbList but no Service or LocalBusiness describing the baby shower styling, and there is no FAQPage.",
+        "fix": "Add a page-specific Service schema (area served: Sydney), confirm the Organization block carries sameAs, and add FAQPage only with the visible FAQs.",
+        "rule": "M2/M24"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "The copy states 'baby shower decorations Sydney hosts have booked' and 'our own photos', and the 'Request A Quote' call to action implies a quote service, all unverified assertions.",
+        "fix": "Verify with the client that all 11 photos are their own jobs and that the quote and booking process wording is accurate before publishing.",
+        "rule": "M21/2.11"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "There are 11 images on a 169-word page, and the audit cannot confirm that they have unique descriptive alt text, width/height attributes and lazy loading.",
+        "fix": "Check each image uses a unique /uploads/ lowercase-hyphen filename, descriptive alt text, explicit width and height and lazy loading below the fold.",
+        "rule": "M3/M17/M28"
+      }
+    ],
+    "auditedAt": "2026-12-11T05:26:29.676Z",
+    "auditedBy": "alper",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-13": {
+    "pageId": "pg-13",
+    "path": "/portfolio-item/bridal-showers",
+    "score": 58,
+    "summary": "A clean, well-titled gallery page with a single H1 and correct basic schema, but it is thin at 159 words, has no data table, no FAQ or answer-first sections, and lacks proof and contextual links.",
+    "suggestedTitle": "Bridal Shower Balloons Sydney | Floral Hearts & Garlands",
+    "suggestedMeta": "Bridal shower balloons in Sydney: floral hearts, rose gold letters and dessert table garlands styled on site. Browse the photos, then request a quote.",
+    "schemaRecommendation": "Keep BreadcrumbList and ImageGallery. Replace the generic Organization with LocalBusiness (or reference the site-wide one by @id) carrying real sameAs profiles. Add a Service schema for bridal shower balloon styling. Add FAQPage only once a visible FAQ exists, mirroring it verbatim.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "At 159 words with only two H2 sections, the page is far thinner than a service-intent page needs and is unlikely to match the depth of the live top 3 for bridal shower balloons.",
+        "fix": "Benchmark the top 3 results for the primary term, then expand with researched sections on setups, colour palettes, what is included, lead times and how to order.",
+        "rule": "M10/§7.4"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "No FAQ section, so common questions (cost, delivery to venues, how far ahead to book, how long balloons last) go unanswered and the page has no FAQ schema.",
+        "fix": "Add 5-6 researched FAQs, each opening with a direct 40-60 word answer, and mirror them in FAQPage JSON-LD.",
+        "rule": "M15/M2"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The page has no comparison or decision table, such as packages, set-up types or a size guide.",
+        "fix": "Add a real HTML table (for example set-up type vs best for vs typical space vs how it is delivered) under a question-style H2, using only figures the client verifies.",
+        "rule": "M14"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The two H2s are generic ('Florals, hearts and rose gold', 'Planning a bridal shower set-up') and do not map to the real question universe for bridal shower balloons.",
+        "fix": "Rewrite the H2/H3s from researched queries, such as bridal shower balloon ideas, dessert table garlands, and how to order bridal shower balloons.",
+        "rule": "M10/M19"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "Sections do not open with a standalone answer-first definition, and the page does not define what a bridal shower balloon set-up is near the top.",
+        "fix": "Open the page and each H2 with a 40-60 word direct answer, including a one-sentence definition of the service and what is included.",
+        "rule": "M15"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Internal links to the private event balloon styling page and the main gallery appear as passing mentions, and there are no exact-match anchors to the related money pages. The wedding and baby shower galleries are not linked either.",
+        "fix": "Weave descriptive anchors in the relevant sentences (for example to /balloons-for-private-events, /gallery, /portfolio-item/wedding-balloons and /balloon-garland), styled as visible links, and each linked once.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "There is no visible proof beyond the image set: no real reviews, no named stylist, no experience evidence, no service area or lead-time detail.",
+        "fix": "Add real GBP review quotes, a short experience statement the client can verify, and a named stylist or author byline if appropriate.",
+        "rule": "M16"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "The schema carries a generic Organization plus ImageGallery and BreadcrumbList, with no Service or LocalBusiness type describing what is offered and where.",
+        "fix": "Add a page-specific Service schema (areaServed Sydney) and use LocalBusiness with sameAs, ensuring all values come from the fact register.",
+        "rule": "M2/M16"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The page sits close to /portfolio-item/wedding-balloons, /portfolio-item/baby-shower-balloons and /balloons-for-private-events, which share the gallery format and a similar celebration intent.",
+        "fix": "Keep this page owning the bridal shower term only, avoid listing other occasion terms as supporting keywords, and link to the siblings with distinct anchors.",
+        "rule": "M12"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The current title has no location, and the 'Photo Ideas from Real Set-ups' wording is generic next to sibling gallery titles; it is also under 60 characters but misses Sydney.",
+        "fix": "Use the primary keyword plus Sydney within about 60 characters, such as the suggested title.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 155 characters but has no location and ends on a call to 'send us the one you like' rather than a clear service benefit.",
+        "fix": "Include Sydney, the service and a clear call to action within 160 characters, as in the suggested meta.",
+        "rule": "M7/M8"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "The copy states that bridal shower balloons are 'styled by The Balloon Stylist for showers at homes and venues'. This is a service claim the build flow wants verified.",
+        "fix": "Verify with the client that bridal showers are delivered and styled at both homes and venues, and that every photo is a real job, before keeping this wording.",
+        "rule": "M21"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "The page carries 10 images, and there is no sign of explicit width and height or lazy-loading on below-the-fold images.",
+        "fix": "Confirm every image has width/height attributes, descriptive alt text and lazy-loading below the fold.",
+        "rule": "M17"
+      }
+    ],
+    "auditedAt": "2026-12-11T05:26:45.735Z",
+    "auditedBy": "alper",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-14": {
+    "pageId": "pg-14",
+    "path": "/portfolio-item/cake-flowers",
+    "score": 58,
+    "summary": "A clean, answer-oriented gallery page with one H1 and sensible title and meta, but it is thin at 162 words, has no table, a mismatched URL slug, a weak schema set, and only one contextual link in body prose.",
+    "suggestedTitle": "Engagement Balloon Ideas Sydney | Garlands & Letters",
+    "suggestedMeta": "Engagement balloon ideas in Sydney from The Balloon Stylist: neutral garlands, light up LOVE and I DO letters and marble tones. Browse photos, then request a quote.",
+    "schemaRecommendation": "Keep ImageGallery and BreadcrumbList. Add a Service or LocalBusiness node (Sydney service area, no street address) and give the Organization node sameAs links to the real profiles. Add FAQPage only if visible FAQs are added, and make it mirror them verbatim.",
+    "findings": [
+      {
+        "category": "technical",
+        "severity": "high",
+        "issue": "The URL slug /portfolio-item/cake-flowers does not match the page topic (engagement balloons), which weakens relevance signals and looks like a leftover from another page.",
+        "fix": "Move to a topic slug such as /portfolio-item/engagement-balloons with a 301 redirect from the old URL, and update the internal links and breadcrumb.",
+        "rule": "M7"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "At about 162 words the page is very thin, with no benchmark depth, no pricing or cost factors, no process, and no FAQ for engagement-style questions.",
+        "fix": "Benchmark the live top 3 for engagement balloon ideas and expand with researched H2/H3 sections, such as colour palettes, venues, lead time and what is included, with specifics competitors omit.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The page has no comparison or decision table.",
+        "fix": "Add a real semantic table under a question-style H2, such as which engagement set-up suits which space (garland, light up letters, arch) with size, setting and styling notes, using only figures confirmed by the client.",
+        "rule": "M14"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The H2 'Garlands, light up letters and marble tones' does not open with a direct 40-60 word answer, and the page never defines its core service (engagement balloon styling) in one sentence near the top.",
+        "fix": "Open each section with a self-contained 40-60 word answer, and add a one-sentence definition of the engagement styling service under the H1.",
+        "rule": "M15"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "There are only two H2s and no H3s, so the researched question universe (cost, lead time, venues, what is included, colours) is not reflected in headings.",
+        "fix": "Add researched H2/H3 headings, such as how far ahead to book, engagement party venues and light up letter options, each with an answer-first opening.",
+        "rule": "M10"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Internal links are thin: one 'styled garland' link, and 'go back to our gallery' is a navigational afterthought. There are no links to the wedding balloons or bridal shower siblings or to the Sydney service pages, and the garland anchor is not exact-match to the target's term.",
+        "fix": "Weave exact-match anchors into the prose where each topic arises, for example 'balloon garland hire' to /balloon-garland and 'wedding balloons' to /portfolio-item/wedding-balloons, each styled visibly as a link.",
+        "rule": "M9"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The title and body overlap in theme with /portfolio-item/wedding-balloons (proposal and floral heart styling) and /portfolio-item/bridal-showers, and there is no location term in the title to separate it from those.",
+        "fix": "Add a Sydney location term, keep this page's primary term as engagement balloon ideas, and avoid proposal or wedding terms in its title and meta.",
+        "rule": "M12"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "Schema is Organization, ImageGallery and BreadcrumbList only, with no Service or LocalBusiness node tying the page to the offer and the Sydney service area.",
+        "fix": "Add a Service node for engagement balloon styling with areaServed Sydney, and check the Organization node has sameAs to the real profiles.",
+        "rule": "M2"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The page has no visible experience or trust evidence, such as years styling, real client reviews or event counts.",
+        "fix": "Add a short verified experience line and real GBP reviews only, with nothing invented, and confirm the facts with the client first.",
+        "rule": "M16"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description omits the Sydney location and uses a generic 'Browse the photos' call to action.",
+        "fix": "Use a version that includes Sydney and keeps it within about 160 characters.",
+        "rule": "M7"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "The copy speaks of venues and guest numbers ('where the party is and how many guests') without stating the delivery or install area, and any lead time or install claims are unconfirmed.",
+        "fix": "Verify with the client what service area, installation and lead time can be stated before adding such claims.",
+        "rule": "M21"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "Nine images are present but alt text, width/height attributes and lazy-loading cannot be confirmed from the audit data.",
+        "fix": "Check that every image has descriptive alt text, explicit width and height and lazy-loading below the fold, and that all use /uploads/ paths.",
+        "rule": "M17"
+      }
+    ],
+    "auditedAt": "2026-12-11T05:26:59.968Z",
+    "auditedBy": "alper",
+    "model": "claude-sonnet-5-5"
   }
 }
