@@ -5093,10 +5093,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-11T00:49:55.608Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T01:23:36.236Z",
+    "updatedAt": "2026-12-11T01:26:30.128Z",
     "updatedBy": "derek"
   }
 ]
