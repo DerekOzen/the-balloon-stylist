@@ -5137,7 +5137,7 @@
   },
   {
     "id": "pg-288",
-    "path": "/about-us-2",
+    "path": "/about-us",
     "type": "page",
     "title": "About The Balloon Stylist | Evra, Lead Stylist",
     "seoTitle": "About The Balloon Stylist | Evra, Lead Stylist",
@@ -5145,10 +5145,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-11T03:10:14.582Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-11T03:10:14.582Z",
+    "updatedAt": "2026-12-11T03:12:49.754Z",
     "updatedBy": "alper"
   }
 ]
