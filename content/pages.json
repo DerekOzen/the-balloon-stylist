@@ -5091,12 +5091,12 @@
     "seoTitle": "Thank You | The Balloon Stylist",
     "seoDescription": "Thank you for your enquiry. The Balloon Stylist will come back to you with a quote.",
     "layout": "mockup",
-    "headerPartId": null,
+    "headerPartId": "header-1",
     "footerPartId": "footer-1",
     "status": "draft",
     "createdAt": "2026-12-11T00:49:55.608Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-11T00:49:55.608Z",
+    "updatedAt": "2026-12-11T01:23:36.236Z",
     "updatedBy": "derek"
   }
 ]
