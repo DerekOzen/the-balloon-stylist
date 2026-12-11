@@ -4887,13 +4887,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T11:42:54.291Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T08:13:45.691Z",
+    "updatedAt": "2026-12-11T00:47:22.126Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/tbs-penrith-pink-garland-light-up-16.jpg",
-    "featuredImageAlt": "Pink and rose gold balloon garland around a light up number 16 outdoors"
+    "featuredImageAlt": "Pink and rose gold balloon garland around a light up number 16 outdoors",
+    "isHome": false
   },
   {
     "id": "pg-275",
@@ -4905,13 +4906,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T12:10:12.942Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T08:13:52.464Z",
+    "updatedAt": "2026-12-11T00:47:22.126Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/tbs-home-hero-cream-garland-harbour-bridge.jpg",
-    "featuredImageAlt": "Cream and pastel yellow balloon garland on a white arch backdrop beside the harbour, with a costumed performer and the Sydney Harbour Bridge behind"
+    "featuredImageAlt": "Cream and pastel yellow balloon garland on a white arch backdrop beside the harbour, with a costumed performer and the Sydney Harbour Bridge behind",
+    "isHome": false
   },
   {
     "id": "pg-276",
@@ -4923,13 +4925,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T12:10:12.942Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T08:13:59.359Z",
+    "updatedAt": "2026-12-11T00:47:22.126Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/tbs-penrith-pink-garland-light-up-16.jpg",
-    "featuredImageAlt": "Pink and rose gold balloon garland around a light up number 16 outdoors"
+    "featuredImageAlt": "Pink and rose gold balloon garland around a light up number 16 outdoors",
+    "isHome": false
   },
   {
     "id": "pg-277",
@@ -4941,13 +4944,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T12:19:03.798Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T08:14:05.824Z",
+    "updatedAt": "2026-12-11T00:47:22.126Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/tbs-home-hero-cream-garland-harbour-bridge.jpg",
-    "featuredImageAlt": "Cream and pastel yellow balloon garland on a white arch backdrop beside the harbour, with a costumed performer and the Sydney Harbour Bridge behind"
+    "featuredImageAlt": "Cream and pastel yellow balloon garland on a white arch backdrop beside the harbour, with a costumed performer and the Sydney Harbour Bridge behind",
+    "isHome": false
   },
   {
     "id": "pg-278",
@@ -4959,13 +4963,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T12:19:03.798Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T08:14:13.151Z",
+    "updatedAt": "2026-12-11T00:47:22.126Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/tbs-penrith-pink-garland-light-up-16.jpg",
-    "featuredImageAlt": "Pink and rose gold balloon garland around a light up number 16 outdoors"
+    "featuredImageAlt": "Pink and rose gold balloon garland around a light up number 16 outdoors",
+    "isHome": false
   },
   {
     "id": "pg-279",
@@ -4977,13 +4982,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T12:46:02.863Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T08:14:20.696Z",
+    "updatedAt": "2026-12-11T00:47:22.126Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/tbs-home-hero-cream-garland-harbour-bridge.jpg",
-    "featuredImageAlt": "Cream and pastel yellow balloon garland on a white arch backdrop beside the harbour, with a costumed performer and the Sydney Harbour Bridge behind"
+    "featuredImageAlt": "Cream and pastel yellow balloon garland on a white arch backdrop beside the harbour, with a costumed performer and the Sydney Harbour Bridge behind",
+    "isHome": false
   },
   {
     "id": "pg-280",
@@ -5013,13 +5019,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-10T00:19:36.877Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T08:14:27.661Z",
+    "updatedAt": "2026-12-11T00:47:22.126Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/tbs-home-hero-cream-garland-harbour-bridge.jpg",
-    "featuredImageAlt": "Cream and pastel yellow balloon garland on a white arch backdrop beside the harbour, with a costumed performer and the Sydney Harbour Bridge behind"
+    "featuredImageAlt": "Cream and pastel yellow balloon garland on a white arch backdrop beside the harbour, with a costumed performer and the Sydney Harbour Bridge behind",
+    "isHome": false
   },
   {
     "id": "pg-282",
@@ -5031,13 +5038,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-10T01:22:13.840Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T08:14:34.285Z",
+    "updatedAt": "2026-12-11T00:47:22.126Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/tbs-home-hero-cream-garland-harbour-bridge.jpg",
-    "featuredImageAlt": "Cream and pastel yellow balloon garland on a white arch backdrop beside the harbour, with a costumed performer and the Sydney Harbour Bridge behind"
+    "featuredImageAlt": "Cream and pastel yellow balloon garland on a white arch backdrop beside the harbour, with a costumed performer and the Sydney Harbour Bridge behind",
+    "isHome": false
   },
   {
     "id": "pg-283",
