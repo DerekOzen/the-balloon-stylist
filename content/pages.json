@@ -989,13 +989,14 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-06T11:03:49.811Z",
     "createdBy": "mia",
-    "updatedAt": "2026-12-10T07:44:52.020Z",
-    "updatedBy": "derek",
+    "updatedAt": "2026-12-11T03:18:38.483Z",
+    "updatedBy": "alper",
     "featuredImage": "/uploads/tbs-sutherland-shire-blue-gold-column-waterfront-room.jpg",
-    "featuredImageAlt": "Blue, white and gold balloon column with cartoon dog cut-outs in a room overlooking the water"
+    "featuredImageAlt": "Blue, white and gold balloon column with cartoon dog cut-outs in a room overlooking the water",
+    "isHome": false
   },
   {
     "id": "pg-58",
