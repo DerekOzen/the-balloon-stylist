@@ -5298,10 +5298,11 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-11T03:20:14.613Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-11T03:21:02.203Z",
-    "updatedBy": "alper"
+    "updatedAt": "2026-12-11T03:27:59.543Z",
+    "updatedBy": "alper",
+    "isHome": false
   }
 ]
