@@ -9987,5 +9987,26 @@
     "code": 301,
     "at": "2026-12-10T07:06:06.723Z",
     "fromRaw": "/stylexballoonsshop"
+  },
+  {
+    "from": "/balloon-garland-cammeray",
+    "to": "/party-balloons-cammeray",
+    "code": 301,
+    "at": "2026-12-30T06:22:50.596Z",
+    "fromRaw": "/balloon-garland-cammeray"
+  },
+  {
+    "from": "/balloon-garland-leumeah",
+    "to": "/balloons-macarthur",
+    "code": 301,
+    "at": "2026-12-30T06:22:50.596Z",
+    "fromRaw": "/balloon-garland-leumeah"
+  },
+  {
+    "from": "/product-category/stylex",
+    "to": "https://stylexballoons.com.au",
+    "code": 301,
+    "at": "2026-12-30T06:22:50.596Z",
+    "fromRaw": "/product-category/stylex"
   }
 ]
